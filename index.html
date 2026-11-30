@@ -64,6 +64,10 @@
     <button data-tissue="lig" id="ligBtn" class="tissue on">관절 인대 ON</button>
   </div>
 
+  <div class="row tight" id="muscleRow" hidden style="display:none" aria-label="근육 레이어">
+    <button id="muscleBtn" class="tissue on" aria-pressed="true">근육 ON</button>
+  </div>
+
   <div class="row tight" id="texRow">
     <button data-tex="0">질감 끔</button>
     <button data-tex="0.5">질감 0.5</button>
@@ -102,7 +106,8 @@
 
 <script src="vendor/three.min.js"></script>
 <script src="vendor/GLTFLoader.js"></script>
-<script src="h3y-bone-shader.js?v=11"></script>
-<script src="app.js?v=9"></script>
+<script src="h3y-bone-shader.js?v=12"></script>
+<script src="h3y-muscle-shader.js?v=1"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

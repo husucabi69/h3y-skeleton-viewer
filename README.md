@@ -4,14 +4,25 @@
 H3Y ANATOMY STUDIO 3.0.0 (Loop 세분화 UHD) 패키지의 원본 GLB를 브라우저에서 그대로 서빙합니다.
 
 - 개별 뼈 **242개** (`assets/bones/<부위>/<slug>.glb`)
-- 임상 모듈 **62개** (`assets/modules/`)
+- 임상 모듈 **71개** (`assets/modules/`)
 - 부위별 묶음 **13개** (`assets/regions/`)
 - 전신 경량 마스터 **1개** (`assets/master/h3y-full-skeleton-bone-master.glb`)
 - 매니페스트: `assets/index.json` (한국어·영문 명칭, 부위, 삼각형 수, 파일 크기, bbox)
 
+## 근육 레이어 통합 준비 (P0 v1.3)
+
+- 기존 336개 GLB는 그대로 보존. 새 GLB는 `assets/muscles/` 아래에 추가만 한다.
+- `assets/index.json`의 `muscles`는 배열이며 현재 0건이다. P0 원본·셰이더·텍스처가 검수 후 등록될 때까지 가짜 URL/가짜 모델을 넣지 않는다.
+- 항목 필수 키: `slug`, `ko`, `side` (R/L/C/B), `url`, `tris`, `bytes`, `anchors` (원본에 대응하는 origin/insertion 배열), `contentHash` (실제 GLB의 SHA-256). 혼합 GLB라면 `meshNames`로 정확한 근육/건 메쉬 이름을 명시할 수 있다. `shader`는 별도 공급자 이름(선택).
+- 뼈/모듈/부위/전신 항목의 `muscle: ["<등록 slug>"]`가 오버레이를 지정한다. 좌표계 H3Y-FULLSKEL-FRAME-v1 유지; 근육을 개별 원점으로 이동하지 않는다. 항목 변경 시 이전 로드와 믹서 정리.
+- `h3y-muscle-shader.js`가 근육·건을 분리하며, 혼합 GLB의 골격 참조 메쉬는 숨긴다. 기존 디스크·인대 재질 모드는 유지하고 피질골 적용은 골격 레이어로 제한한다.
+- 공급자 `H3YMuscleShader.register(name, {prepare(args) {...}})`는 `{THREE,gltf,meshes,item,renderer,quality}`를 받으며 `{update(dt),setQuality(level),dispose()}` API를 반환한다. 원본 FIBER/COLOR/부착 가중치·스킨·모프는 보존한다. 공급자 미지정 시 정적 PBR 재질, 지정했지만 미등록이면 오류 표시. 원본 animation clip이 있을 때만 AnimationMixer로 재생하며, 실제 P0 가중치 수축 알고리즘은 후속 공급자 통합에서 연결한다.
+- 모든 기존 GLB는 Git blob SHA-1(접두사 git-)으로, 신규 근육은 SHA-256으로 URL 캐시 키를 부여한다. `node scripts/verify-manifest.mjs`는 필수 키, 참조, 실제 해시, 로컬 HTTP 200을 검사한다. `H3Y_VERIFY_BASE_URL` 지정 시 배포 주소 HTTP만 검사한다(파일 해시 독립 검증은 로컬 checkout 사용). GitHub Actions에서 실행.
+- 검수: `node --test scripts/muscle-layer.test.mjs`. 정지/조작 DPR 상한과 고밀도 감축 정책은 v4.2 유지.
+
 ## 뷰어 기능
 
-- **모드 전환**: 개별 뼈 242 / 임상 모듈 62 / 부위별 13 / 전신
+- **모드 전환**: 개별 뼈 242 / 임상 모듈 71 / 부위별 13 / 전신
 - **부위 필터 + 검색**(한글·영문·slug·FMA)
 - 뼈를 고르면 그 뼈만 단독 로드 → `Box3` 기반 자동 정중앙 프레이밍
 - **◀ 이전 / 다음 ▶**, 전체 목록 시트

@@ -12,7 +12,7 @@
 
 <div id="top">
   <div class="tleft">
-    <div id="title">H3Y 전신 골격 <b>242</b> <span class="v4">v4</span></div>
+    <div id="title">H3Y 전신 골격 <b>242</b> <span class="v4">v4.3 P0 검수</span></div>
     <div id="sub">개별 뼈 · 임상 모듈 · 부위별 · 전신 · 디스크 · 관절 인대</div>
   </div>
   <div class="tright">
@@ -66,6 +66,7 @@
 
   <div class="row tight" id="muscleRow" hidden style="display:none" aria-label="근육 레이어">
     <button id="muscleBtn" class="tissue on" aria-pressed="true">근육 ON</button>
+    <label style="font-size:12px">수축 표면 표현 <span id="p0AmountValue">0.00</span> <input id="p0Amount" type="range" min="0" max="1" step="0.05" value="0" disabled aria-label="수축 표면 표현 (형상 변형 없음)"></label>
   </div>
 
   <div class="row tight" id="texRow">
@@ -107,7 +108,8 @@
 <script src="vendor/three.min.js"></script>
 <script src="vendor/GLTFLoader.js"></script>
 <script src="h3y-bone-shader.js?v=12"></script>
-<script src="h3y-muscle-shader.js?v=1"></script>
-<script src="app.js?v=10"></script>
+<script src="h3y-muscle-shader.js?v=2"></script>
+<script src="p0-v13-provider.js?v=2"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

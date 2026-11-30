@@ -51,5 +51,5 @@
     });
     return {setQuality: function () {}, update: function () {}, dispose: function () {}};
   }
-  window.H3YMuscleShader = { register: register, prepare: prepare, classify: classify };
+  window.H3YMuscleLayer = { register: register, prepare: prepare, classify: classify };
 })();

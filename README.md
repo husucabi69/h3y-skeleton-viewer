@@ -12,11 +12,11 @@ H3Y ANATOMY STUDIO 3.0.0 (Loop 세분화 UHD) 패키지의 원본 GLB를 브라�
 ## 근육 레이어 통합 준비 (P0 v1.3)
 
 - 기존 336개 GLB는 그대로 보존. 새 GLB는 `assets/muscles/` 아래에 추가만 한다.
-- `assets/index.json`의 `muscles`는 배열이며 현재 0건이다. P0 원본·셰이더·텍스처가 검수 후 등록될 때까지 가짜 URL/가짜 모델을 넣지 않는다.
+- `assets/index.json`의 `muscles`는 배열이며 현재 두장근 양측 P0 v1.3 1건이다. 원본 GLB와 셰이더·2K 텍스처 7장을 추가했으며 임상 승인은 보류한다.
 - 항목 필수 키: `slug`, `ko`, `side` (R/L/C/B), `url`, `tris`, `bytes`, `anchors` (원본에 대응하는 origin/insertion 배열), `contentHash` (실제 GLB의 SHA-256). 혼합 GLB라면 `meshNames`로 정확한 근육/건 메쉬 이름을 명시할 수 있다. `shader`는 별도 공급자 이름(선택).
 - 뼈/모듈/부위/전신 항목의 `muscle: ["<등록 slug>"]`가 오버레이를 지정한다. 좌표계 H3Y-FULLSKEL-FRAME-v1 유지; 근육을 개별 원점으로 이동하지 않는다. 항목 변경 시 이전 로드와 믹서 정리.
 - `h3y-muscle-shader.js`가 근육·건을 분리하며, 혼합 GLB의 골격 참조 메쉬는 숨긴다. 기존 디스크·인대 재질 모드는 유지하고 피질골 적용은 골격 레이어로 제한한다.
-- 공급자 `H3YMuscleShader.register(name, {prepare(args) {...}})`는 `{THREE,gltf,meshes,item,renderer,quality}`를 받으며 `{update(dt),setQuality(level),dispose()}` API를 반환한다. 원본 FIBER/COLOR/부착 가중치·스킨·모프는 보존한다. 공급자 미지정 시 정적 PBR 재질, 지정했지만 미등록이면 오류 표시. 원본 animation clip이 있을 때만 AnimationMixer로 재생하며, 실제 P0 가중치 수축 알고리즘은 후속 공급자 통합에서 연결한다.
+- 공급자 `H3YMuscleLayer.register(name, {prepare(args) {...}})`는 `{THREE,gltf,meshes,item,renderer,quality}`를 받으며 `{update(dt),setQuality(level),dispose()}` API를 반환한다. 원본 FIBER/COLOR/부착 가중치·스킨·모프는 보존한다. 공급자 미지정 시 정적 PBR 재질, 지정했지만 미등록이면 오류 표시. 원본 animation clip이 있을 때만 AnimationMixer로 재생하며, 실제 P0 가중치 수축 알고리즘은 후속 공급자 통합에서 연결한다.
 - 모든 기존 GLB는 Git blob SHA-1(접두사 git-)으로, 신규 근육은 SHA-256으로 URL 캐시 키를 부여한다. `node scripts/verify-manifest.mjs`는 필수 키, 참조, 실제 해시, 로컬 HTTP 200을 검사한다. `H3Y_VERIFY_BASE_URL` 지정 시 배포 주소 HTTP만 검사한다(파일 해시 독립 검증은 로컬 checkout 사용). GitHub Actions에서 실행.
 - 검수: `node --test scripts/muscle-layer.test.mjs`. 정지/조작 DPR 상한과 고밀도 감축 정책은 v4.2 유지.
 
@@ -78,3 +78,9 @@ H3Y ANATOMY STUDIO 3.0.0 (Loop 세분화 UHD) 패키지의 원본 GLB를 브라�
 BodyParts3D, © The Database Center for Life Science (DBCLS), licensed under CC BY 4.0.
 Adaptation for H3Y Anatomy Studio, full-skeleton 3.0.0 (welded, Loop-subdivided, re-normalled, re-framed, occlusion-baked).
 three.js r147 — MIT.
+
+## P0 v1.3 검수판
+
+- 머리·목 모듈: `index.html#m=head_neck`. 기존 하악골·치아 포함 57개 골격 유지. 원본 P0 내 골격 8개는 중복 렌더링에서 제외한다.
+- 원본 GLB SHA-256: 179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c. 기시 8개·정지 2개 anchor 및 footprint 원본을 보존한다. 수축 슬라이더는 공급자 셰이더의 uAmount(색/거칠기)만 조정한다. 실제 정점 변형용 weight, skin, morph, animation clip이 원본 GLB에 없어 기하학적 수축을 구현했다고 주장하지 않는다. FIBER.w는 근건이행부 정보로 유지한다.
+- CC BY 4.0 골격 출처 고지 유지. P0 v1.3 임상 검수 전.

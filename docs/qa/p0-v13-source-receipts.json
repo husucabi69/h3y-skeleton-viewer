@@ -1,0 +1,63 @@
+{
+  "files": [
+    {
+      "path": "assets/muscles/p0-v13/P0_longus_capitis_both.glb",
+      "bytes": 13753176,
+      "sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c"
+    },
+    {
+      "path": "assets/muscles/p0-v13/solomon-v13.mjs",
+      "bytes": 22069,
+      "sha256": "77450b01db724a9a85db42f2ac2852089e0e07b9c23b1e2139806befb173a759"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/muscle_albedo_2048.png",
+      "bytes": 639572,
+      "sha256": "12383c364159a09c8daeb1b378a515f0c853b12c13796b37ba3177eafcca585a"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/muscle_normal_2048.png",
+      "bytes": 2795369,
+      "sha256": "a2035e5ea6ffa45c2e2dfafe59526234c8e2833fc06a20b276bb10825708f19d"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/muscle_orm_2048.png",
+      "bytes": 928422,
+      "sha256": "d4a602eea8033317189586297dbb5afed3ed93c40750da5fd2e38b90d198554a"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/tendon_albedo_2048.png",
+      "bytes": 180540,
+      "sha256": "1d93aab5ead6da1a28a78ec876a9046e4a96fdaa49d84ad72f230414a4f74a40"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/tendon_normal_2048.png",
+      "bytes": 163891,
+      "sha256": "efac70e138e8ec4ceb60ffc36ccc53f7af217ad16d46ef99a3dfd091273d6035"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/tendon_orm_2048.png",
+      "bytes": 178582,
+      "sha256": "c5abe1b5ed903cfaaed4af57232c3b1223904bbb6623908362cae46851968b31"
+    },
+    {
+      "path": "assets/muscles/p0-v13/tex/mtj_mask_2048.png",
+      "bytes": 866358,
+      "sha256": "50809cb03e81b2fc6d392282176ced13dd77c3effdd71b9007e5079c85105aaa"
+    },
+    {
+      "path": "assets/muscles/p0-v13/anchors.json",
+      "bytes": 4747,
+      "sha256": "8dc25335dd2b7ead0055fe2fa24bcdf283ae43f7902ecc7bca5d6d8e1838c4ba"
+    },
+    {
+      "path": "assets/muscles/p0-v13/footprint-mask.json",
+      "bytes": 179104,
+      "sha256": "863c3fbb0ee1564631e3862af457f8ade8872628e1079acb6710410f37533c8c"
+    }
+  ],
+  "referenceBones": 8,
+  "sourceHash": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+  "clinicalApproved": false,
+  "geometryContraction": false
+}

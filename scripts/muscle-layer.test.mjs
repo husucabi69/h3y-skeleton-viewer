@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 const source = await readFile(new URL('../h3y-muscle-shader.js',import.meta.url),'utf8');
 function makeContext(){
   const window={}; vm.runInNewContext(source,{window,Map,Error,Array});
-  return window.H3YMuscleShader;
+  return window.H3YMuscleLayer;
 }
 function mesh(name,materialName,userData={}){
   const material={name:materialName,roughness:0.3,metalness:0.5,userData:{},clone(){return {...this,userData:{...this.userData}};}};
@@ -45,7 +45,7 @@ test('viewer routes bones, tissue and muscles separately and advances authored m
   const bone=await readFile(new URL('../h3y-bone-shader.js',import.meta.url),'utf8');
   assert.match(app,/meshFilter: function \(o\) \{ return o.userData.h3yLayer === 'bone'; \}/);
   assert.match(app,/applyH3YTissueShader\(THREE, S.tissueGroup/);
-  assert.match(app,/H3YMuscleShader\.prepare\(THREE, gltf, item/);
+  assert.match(app,/H3YMuscleLayer\.prepare\(THREE, gltf, item/);
   assert.match(app,/loader\.loadAsync\(assetUrl\(item.url, item.contentHash\)\)/);
   assert.match(app,/if \(S.mixer\) S.mixer.update\(dt\)/);
   assert.match(app,/idle \? 3.0 : 2.0/);

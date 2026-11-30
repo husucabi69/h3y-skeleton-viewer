@@ -17,3 +17,4 @@ jobs:
       - run: node --check app.js && node --check h3y-bone-shader.js && node --check h3y-muscle-shader.js
       - run: node scripts/verify-manifest.mjs
       - run: node --test scripts/muscle-layer.test.mjs
+      - run: node --check p0-v13-provider.js && node scripts/verify-p0-source.mjs

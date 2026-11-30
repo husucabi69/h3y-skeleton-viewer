@@ -9,7 +9,7 @@
       "modules": 71,
       "regions": 13,
       "master": 1,
-      "muscles": 0
+      "muscles": 1
     },
     "frame": "H3Y-FULLSKEL-FRAME-v1",
     "attribution": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0 — adaptation by H3Y Anatomy Studio 3.0.0",
@@ -19,7 +19,7 @@
       "other_ligaments": "전종인대·후종인대, 발목(ATFL·CFL·삼각), 어깨(AC·CA·CH), 고관절(엉덩·두덩·궁둥넙다리) (양측)"
     },
     "muscles": {
-      "status": "schema-ready; P0 assets not registered",
+      "status": "P0 v1.3 loaded; clinical approval pending",
       "frame": "H3Y-FULLSKEL-FRAME-v1",
       "contentHash": "sha256 for new muscle files; git blob SHA-1 for inherited GLB"
     }
@@ -839,7 +839,10 @@
           "assets/tissue/ligaments/spine_lig_c.glb"
         ]
       },
-      "contentHash": "git-e29cf523a8b1b115384c4fb21887b044be942d9a"
+      "contentHash": "git-e29cf523a8b1b115384c4fb21887b044be942d9a",
+      "muscle": [
+        "longus_capitis_p0_v13"
+      ]
     },
     {
       "slug": "knee_R",
@@ -7194,7 +7197,320 @@
       "joints_all": "assets/tissue/ligaments/joints_all.glb"
     }
   },
-  "muscles": [],
+  "muscles": [
+    {
+      "slug": "longus_capitis_p0_v13",
+      "ko": "두장근 양측 (P0 v1.3 · 검수용)",
+      "side": "B",
+      "url": "assets/muscles/p0-v13/P0_longus_capitis_both.glb",
+      "tris": 196608,
+      "bytes": 13753176,
+      "anchors": {
+        "origin": [
+          {
+            "id": "R_C3",
+            "side": "R",
+            "level": "C3",
+            "bone_node": "vertebra_C03",
+            "anchor": [
+              0.02410887784392213,
+              0.07950796921191133,
+              -0.12708040512659316
+            ],
+            "normal": [
+              0.011207268650003202,
+              0.9884108372586244,
+              -0.15138828857976977
+            ],
+            "t1": [
+              -0.9871631132851606,
+              0.03505902053516296,
+              0.1558199372617769
+            ],
+            "t2": [
+              0.1593216397686006,
+              0.1476986183713985,
+              0.9761156351747595
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "R_C4",
+            "side": "R",
+            "level": "C4",
+            "bone_node": "vertebra_C04",
+            "anchor": [
+              0.02196101273426039,
+              0.08220929529209767,
+              -0.14405692622259236
+            ],
+            "normal": [
+              -0.10730317226717807,
+              0.9331837885335676,
+              -0.3430073556638953
+            ],
+            "t1": [
+              -0.768504700823693,
+              0.1410337661682716,
+              0.6241073638503871
+            ],
+            "t2": [
+              0.630782493442301,
+              0.3305714652212604,
+              0.7020227577138669
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "R_C5",
+            "side": "R",
+            "level": "C5",
+            "bone_node": "vertebra_C05",
+            "anchor": [
+              0.023554345577285356,
+              0.0830456680501222,
+              -0.1630345134641544
+            ],
+            "normal": [
+              0.6642637681860466,
+              0.6804441042546509,
+              -0.30943410810762245
+            ],
+            "t1": [
+              -0.6832545191752891,
+              0.7206052496565443,
+              0.1178615127765382
+            ],
+            "t2": [
+              0.30317801421247303,
+              0.1331311201504569,
+              0.9435884677896749
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "R_C6",
+            "side": "R",
+            "level": "C6",
+            "bone_node": "vertebra_C06",
+            "anchor": [
+              0.025384490073803345,
+              0.08526872092302143,
+              -0.17624819354378599
+            ],
+            "normal": [
+              0.5501362651653541,
+              0.8087714270745998,
+              -0.20793957895896295
+            ],
+            "t1": [
+              -0.8273929986754224,
+              0.5616040268724775,
+              -0.004662911484280308
+            ],
+            "t2": [
+              0.11300847531405712,
+              0.1746129884869197,
+              0.9781305581357015
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "L_C3",
+            "side": "L",
+            "level": "C3",
+            "bone_node": "vertebra_C03",
+            "anchor": [
+              -0.02349639857849322,
+              0.07937914694269856,
+              -0.12748709415933465
+            ],
+            "normal": [
+              0.03445006840046569,
+              0.988340895045043,
+              -0.1483086914808654
+            ],
+            "t1": [
+              0.9880905090608595,
+              -0.011414932491641857,
+              0.15344981335949182
+            ],
+            "t2": [
+              0.14996779217903713,
+              -0.15182876702975145,
+              -0.9769635033158458
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "L_C4",
+            "side": "L",
+            "level": "C4",
+            "bone_node": "vertebra_C04",
+            "anchor": [
+              -0.022319296085966948,
+              0.08192673913053349,
+              -0.14431166448304886
+            ],
+            "normal": [
+              -0.424357652922239,
+              0.9054437881253737,
+              0.009598382754500258
+            ],
+            "t1": [
+              0.9054836757452258,
+              0.4243808787239273,
+              -0.0004274721301341336
+            ],
+            "t2": [
+              -0.004460422092510082,
+              0.008509777827921089,
+              -0.9999538430928081
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "L_C5",
+            "side": "L",
+            "level": "C5",
+            "bone_node": "vertebra_C05",
+            "anchor": [
+              -0.022597431512805563,
+              0.08269827596946984,
+              -0.1625004416122061
+            ],
+            "normal": [
+              -0.7816179809323924,
+              0.5808381303419762,
+              0.22737721570994734
+            ],
+            "t1": [
+              0.5870872031362786,
+              0.8081926137925152,
+              -0.04640382446355371
+            ],
+            "t2": [
+              -0.2107176969236147,
+              0.09722019004332329,
+              -0.9727005124143545
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          },
+          {
+            "id": "L_C6",
+            "side": "L",
+            "level": "C6",
+            "bone_node": "vertebra_C06",
+            "anchor": [
+              -0.024095253614129963,
+              0.0851760267813387,
+              -0.17612479342945997
+            ],
+            "normal": [
+              -0.8330020412508194,
+              0.5531325409338439,
+              0.012328480524283527
+            ],
+            "t1": [
+              0.5521698740131974,
+              0.8325438557037418,
+              -0.0444877349636602
+            ],
+            "t2": [
+              -0.03487161459149627,
+              -0.030250958497486605,
+              -0.9989338566720849
+            ],
+            "half_a_m": 0.00155,
+            "half_b_m": 0.00115
+          }
+        ],
+        "insertion": [
+          {
+            "id": "R_OCC",
+            "side": "R",
+            "level": "OCC",
+            "bone_node": "occipital_bone",
+            "anchor": [
+              0.004901299552014153,
+              0.08361976273770763,
+              -0.07530850027897766
+            ],
+            "normal": [
+              0.023790210157599617,
+              0.839124012350162,
+              -0.5434196516487255
+            ],
+            "t1": [
+              -0.4284484871478574,
+              0.4996813085505611,
+              0.7528283228903594
+            ],
+            "t2": [
+              0.9032529655425271,
+              0.21491738362115723,
+              0.37140893696310917
+            ],
+            "half_a_m": 0.003,
+            "half_b_m": 0.0058
+          },
+          {
+            "id": "L_OCC",
+            "side": "L",
+            "level": "OCC",
+            "bone_node": "occipital_bone",
+            "anchor": [
+              -0.008804920154065025,
+              0.08391037599234036,
+              -0.07270813552160486
+            ],
+            "normal": [
+              -0.28205144763875434,
+              0.8171929820935812,
+              -0.5026356641762332
+            ],
+            "t1": [
+              -0.3372286393191987,
+              0.4060291875473,
+              0.8493627868482355
+            ],
+            "t2": [
+              0.8981780590215979,
+              0.40906714470448435,
+              0.16105975728131347
+            ],
+            "half_a_m": 0.003,
+            "half_b_m": 0.0058
+          }
+        ]
+      },
+      "contentHash": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+      "meshNames": [
+        "lc_muscle_R",
+        "lc_origin_slip_C3_R",
+        "lc_origin_slip_C4_R",
+        "lc_origin_slip_C5_R",
+        "lc_origin_slip_C6_R",
+        "lc_muscle_L",
+        "lc_origin_slip_C3_L",
+        "lc_origin_slip_C4_L",
+        "lc_origin_slip_C5_L",
+        "lc_origin_slip_C6_L"
+      ],
+      "shader": "solomon-p0-v13",
+      "frame": "H3Y-FULLSKEL-FRAME-v1",
+      "status": "PENDING_SPECIALIST_REVIEW",
+      "motion": "surface-only; source has no deformation weights, skin or morph",
+      "footprint": "assets/muscles/p0-v13/footprint-mask.json"
+    }
+  ],
   "contentHashes": {
     "assets/bones/01_skull/ethmoid.glb": "git-6d38cc80ecab6221a39ef8b7f36f8fff4e429781",
     "assets/bones/01_skull/frontal_bone.glb": "git-b13af8d385d5b2ede585cff606cb5dd9c3e516fc",
@@ -7531,6 +7847,7 @@
     "assets/tissue/ligaments/spine_lig_all.glb": "git-b62deba80b5240c504e7bae0ac1a4f2bc8947de6",
     "assets/tissue/ligaments/spine_lig_c.glb": "git-86388c67de653111846367107a2bd547c263d31f",
     "assets/tissue/ligaments/spine_lig_l.glb": "git-b455f1ba9e67cfc2549d512adad2e91b459a1d65",
-    "assets/tissue/ligaments/spine_lig_t.glb": "git-5e53d381cc5fe1c60ffd6a4aae5572687a08c383"
+    "assets/tissue/ligaments/spine_lig_t.glb": "git-5e53d381cc5fe1c60ffd6a4aae5572687a08c383",
+    "assets/muscles/p0-v13/P0_longus_capitis_both.glb": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c"
   }
 }

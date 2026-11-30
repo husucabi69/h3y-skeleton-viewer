@@ -638,6 +638,7 @@
     btn.classList.toggle('on', S.muscleOn);
     btn.setAttribute('aria-pressed', String(S.muscleOn));
     btn.textContent = '근육 ' + (S.muscleOn ? 'ON' : 'OFF');
+    if ($('p0Amount')) $('p0Amount').disabled = !S.muscleOn || !S.muscleApis.some(function(api){return api.surfaceOnly;});
   }
   function updateSceneBudget() {
     var n = 0; holder.traverse(function (o) {
@@ -669,7 +670,7 @@
       try {
         gltf = await loader.loadAsync(assetUrl(item.url, item.contentHash));
         if (seq !== S.muscleSeq) { disposeScene(gltf.scene); return; }
-        api = await window.H3YMuscleShader.prepare(THREE, gltf, item, renderer, S.tex);
+        api = await window.H3YMuscleLayer.prepare(THREE, gltf, item, renderer, S.tex);
         if (seq !== S.muscleSeq) { if (api.dispose) api.dispose(); disposeScene(gltf.scene); return; }
         apis.push(api); group.add(gltf.scene);
         gltf.scene.traverse(function (o) {
@@ -694,6 +695,8 @@
       mixers.forEach(function (m) { m.mixer.update(dt); });
       apis.forEach(function (api) { if (api.update) api.update(dt); });
     }, stop: function () { mixers.forEach(function (m) { m.mixer.stopAllAction(); m.mixer.uncacheRoot(m.root); }); } };
+    updateMuscleUI();
+    if ($('p0Amount')) { $('p0Amount').value=0; $('p0AmountValue').textContent='0.00'; }
     updateSceneBudget(); applyShadow(); notifyMotion();
     if (failures.length) { console.warn('Muscle layer', failures); statusEl.textContent = '근육 로드 실패: ' + failures.length; }
     S.muscleErrors = failures;
@@ -1117,6 +1120,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-tissue]'), function (b) {
     b.addEventListener('click', function () { setTissue(b.dataset.tissue, !S.tissue[b.dataset.tissue]); });
   });
+  if ($('p0Amount')) $('p0Amount').addEventListener('input',function(){var v=Number(this.value);S.muscleApis.forEach(function(api){if(api.setAmount)api.setAmount(v);});$('p0AmountValue').textContent=v.toFixed(2);notifyMotion();});
   if ($('muscleBtn')) $('muscleBtn').addEventListener('click', function () { S.muscleOn = !S.muscleOn; if (S.current) loadMuscle(); });
   if ($('shadowBtn')) $('shadowBtn').addEventListener('click', function () { setShadow(!S.shadow); });
   $('prev').addEventListener('click', function () { step(-1); });

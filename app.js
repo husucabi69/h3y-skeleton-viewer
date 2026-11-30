@@ -1,6 +1,6 @@
 /* H3Y 전신 골격 242 — 검수 전용 독립 웹 뷰어
  * 카메라 조작은 패키지의 육안검수_무릎하지_UHD_v2.html 방식을 그대로 계승하고,
- * 개별 뼈 242 / 임상 모듈 62 / 부위 13 / 전신 마스터를 한 화면에서 오가도록 확장했다.
+ * 개별 뼈 242 / 임상 모듈 71 / 부위 13 / 전신 마스터를 한 화면에서 오가도록 확장했다.
  */
 (function () {
   'use strict';
@@ -92,7 +92,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('[data-theme]'), function (b) {
       b.classList.toggle('on', b.dataset.theme === name);
     });
-    if (S.shaderApi && S.shaderApi.setRim) S.shaderApi.setRim(t.shaderRim);
+    [S.shaderApi, S.tissueShaderApi].forEach(function (api) { if (api && api.setRim) api.setRim(t.shaderRim); });
     try { localStorage.setItem('h3y-skel-theme', name); } catch (e) {}
   }
 
@@ -111,6 +111,9 @@
     tex: 1.0,
     loadSeq: 0,
     shaderApi: null,
+    tissueShaderApi: null,
+    muscleBySlug: {}, muscleGroup: null, muscleSeq: 0, muscleApis: [], mixer: null, muscleOn: true,
+    contentHashes: {},
     shaderBroken: false,
     current: null,
     pickedBone: null,
@@ -322,7 +325,7 @@
     fallbackMaterials();
     var mat = level > 0 ? fbStd : fbFlat;
     holder.traverse(function (o) {
-      if (o.isMesh) o.material = mat;
+      if (o.isMesh && o.userData.h3yLayer === 'bone') o.material = mat;
     });
   }
 
@@ -332,25 +335,32 @@
       b.classList.toggle('on', parseFloat(b.dataset.tex) === level);
     });
     if (!pickables.length) return;
-    if (!S.shaderBroken && window.H3YBoneShader) {
-      try {
-        if (S.shaderApi) {
-          S.shaderApi.setQuality(level);
-          S.shaderApi.setDetail(level);
-          return;
-        }
-        S.shaderApi = window.H3YBoneShader.applyH3YBoneShader(THREE, holder, { quality: level, detail: level });
-        if (S.shaderApi && S.shaderApi.setRim) S.shaderApi.setRim((THEMES[themeName] || THEMES.dark).shaderRim);
-        return;
-      } catch (e) {
-        S.shaderBroken = true;
-      }
-    }
-    paintFallback(level);
+    applyShaderToHolder();
+    applyTissueShader();
+    S.muscleApis.forEach(function (api) { if (api.setQuality) api.setQuality(level); });
   }
 
   // ---------- 로딩 ----------
   var loader = new THREE.GLTFLoader();
+
+  function assetUrl(u, hash) {
+    var url = new URL(u, document.baseURI);
+    var key = String(u).replace(/^\.\//, '');
+    var h = hash || S.contentHashes[key] || (S.data && S.data.meta.build);
+    if (h) url.searchParams.set('v', h);
+    return url.href;
+  }
+
+  function disposeScene(root) {
+    if (!root) return;
+    var geometries = new Set(), materials = new Set();
+    root.traverse(function (o) { if (!o.isMesh) return; if (o.geometry) geometries.add(o.geometry); (Array.isArray(o.material) ? o.material : [o.material]).forEach(function (m) { if (m && m !== fbFlat && m !== fbStd) materials.add(m); }); });
+    geometries.forEach(function (g) { g.dispose(); }); materials.forEach(function (m) { m.dispose(); });
+  }
+  function dropPickables(root) {
+    var nodes = new Set(); root.traverse(function (o) { nodes.add(o); });
+    for (var i = pickables.length - 1; i >= 0; i--) if (nodes.has(pickables[i])) pickables.splice(i, 1);
+  }
 
   function pickSlug(o) {
     var p = o;
@@ -369,6 +379,7 @@
 
   function disposeHolder() {
     S.shaderApi = null;
+    disposeMuscle();
     disposeTissue();
     for (var i = holder.children.length - 1; i >= 0; i--) {
       var root = holder.children[i];
@@ -408,6 +419,7 @@
     nameEl.textContent = item.ko;
     sub2El.textContent = metaLine(item);
     disposeHolder();
+    updateMuscleUI();
 
     var root = new THREE.Group();
     root.name = 'h3y_bone_root';
@@ -426,11 +438,12 @@
       statusEl.textContent = (S.idx + 1) + ' / ' + S.items.length;
       updateHash(item);
       loadTissue();
+      loadMuscle();
     };
     urls.forEach(function (u) {
-      loader.load(u,
+      loader.load(assetUrl(u, urls.length === 1 ? item.contentHash : null),
         function (gltf) {
-          if (seq !== S.loadSeq) return;
+          if (seq !== S.loadSeq || failed) { disposeScene(gltf.scene); return; }
           tris += prepareMeshes(gltf.scene, false, item);
           root.add(gltf.scene);
           if (--pending === 0) finish();
@@ -446,6 +459,7 @@
         function () {
           if (seq !== S.loadSeq) return;
           failed = true;
+          dropPickables(root); disposeScene(root);
           showLoading(false);
           statusEl.textContent = '불러오기 실패';
           sub2El.textContent = '파일을 받지 못했습니다. 잠시 뒤 다시 눌러 주세요.';
@@ -459,6 +473,7 @@
     var tris = 0;
     root.traverse(function (o) {
       if (!o.isMesh) return;
+      o.userData.h3yLayer = isTissue ? 'tissue' : 'bone';
       var g = o.geometry;
       if (g) {
         if (!g.attributes.normal) g.computeVertexNormals();
@@ -535,8 +550,10 @@
 
   function disposeTissue() {
     S.tissueSeq++;
+    S.tissueShaderApi = null;
     if (!S.tissueGroup) { S.tissueUrls = []; return; }
     var tg = S.tissueGroup;
+    dropPickables(tg);
     tg.traverse(function (o) {
       if (o.isMesh) {
         if (o.geometry) o.geometry.dispose();
@@ -570,13 +587,14 @@
     var done = function () {
       if (seq !== S.tissueSeq) return;
       holder.add(tg);
-      applyShaderToHolder();
+      applyTissueShader();
+      updateSceneBudget();
       applyShadow();
       statusEl.textContent = (S.idx + 1) + ' / ' + S.items.length;
     };
     urls.forEach(function (u) {
-      loader.load(u, function (gltf) {
-        if (seq !== S.tissueSeq) return;
+      loader.load(assetUrl(u), function (gltf) {
+        if (seq !== S.tissueSeq) { disposeScene(gltf.scene); return; }
         prepareMeshes(gltf.scene, true, null);
         tg.add(gltf.scene);
         if (--pending === 0) done();
@@ -587,22 +605,100 @@
     });
   }
 
+  function tuneShader(api) {
+    api.setQuality(S.tex); api.setDetail(S.tex);
+    if (api.setRim) api.setRim((THEMES[themeName] || THEMES.dark).shaderRim);
+  }
   function applyShaderToHolder() {
     if (S.shaderBroken || !window.H3YBoneShader) { paintFallback(S.tex); return; }
-    if (!(S.tex > 0.01)) { paintFallback(S.tex); return; }
     try {
-      S.shaderApi = window.H3YBoneShader.applyH3YBoneShader(THREE, holder, { quality: S.tex, detail: S.tex });
-      if (S.shaderApi && S.shaderApi.setRim) S.shaderApi.setRim((THEMES[themeName] || THEMES.dark).shaderRim);
-    } catch (e) {
-      S.shaderBroken = true;
-      paintFallback(S.tex);
-    }
+      if (!S.shaderApi) S.shaderApi = window.H3YBoneShader.applyH3YBoneShader(THREE, holder, {
+        quality: S.tex, detail: S.tex, meshFilter: function (o) { return o.userData.h3yLayer === 'bone'; }
+      });
+      tuneShader(S.shaderApi);
+    } catch (e) { S.shaderBroken = true; paintFallback(S.tex); }
+  }
+  function applyTissueShader() {
+    if (!S.tissueGroup || S.shaderBroken || !window.H3YBoneShader) return;
+    try {
+      if (!S.tissueShaderApi) S.tissueShaderApi = window.H3YBoneShader.applyH3YTissueShader(THREE, S.tissueGroup, { quality: S.tex, detail: S.tex });
+      tuneShader(S.tissueShaderApi);
+    } catch (e) { console.warn('Tissue shader:', e); }
   }
 
+  // ---------- Muscle layer: same holder/frame as bones; never sent to the bone shader ----------
+  function muscleOf(item) {
+    return ((item && item.muscle) || []).map(function (slug) { return S.muscleBySlug[slug]; }).filter(Boolean);
+  }
+  function updateMuscleUI() {
+    var btn = $('muscleBtn'), row = $('muscleRow'), list = muscleOf(S.current);
+    if (!btn || !row) return;
+    row.hidden = !list.length;
+    btn.classList.toggle('on', S.muscleOn);
+    btn.setAttribute('aria-pressed', String(S.muscleOn));
+    btn.textContent = '근육 ' + (S.muscleOn ? 'ON' : 'OFF');
+  }
+  function updateSceneBudget() {
+    var n = 0; holder.traverse(function (o) {
+      if (!o.isMesh || !o.geometry) return;
+      for (var p = o; p && p !== holder; p = p.parent) if (!p.visible) return;
+      var g = o.geometry; n += (g.index ? g.index.count : g.attributes.position.count) / 3;
+    });
+    dprTris = n; applyPixelBudget();
+  }
+  function disposeMuscle() {
+    S.muscleSeq++;
+    if (S.mixer) { S.mixer.stop(); S.mixer = null; }
+    S.muscleApis.forEach(function (api) { if (api.dispose) api.dispose(); });
+    S.muscleApis = [];
+    if (S.muscleGroup) { dropPickables(S.muscleGroup); disposeScene(S.muscleGroup); holder.remove(S.muscleGroup); }
+    S.muscleGroup = null;
+  }
+  async function loadMuscle() {
+    disposeMuscle(); updateMuscleUI();
+    var items = muscleOf(S.current);
+    if (!items.length || !S.muscleOn) { updateSceneBudget(); applyShadow(); return; }
+    var seq = S.muscleSeq, group = new THREE.Group(), apis = [], mixers = [], failures = [];
+    group.name = 'h3y_muscles';
+    // Track in-flight group too so a quick item switch releases already-loaded assets.
+    S.muscleGroup = group; S.muscleApis = apis;
+    await Promise.all(items.map(async function (item) {
+      var gltf, api;
+      try {
+        gltf = await loader.loadAsync(assetUrl(item.url, item.contentHash));
+        if (seq !== S.muscleSeq) { disposeScene(gltf.scene); return; }
+        api = await window.H3YMuscleShader.prepare(THREE, gltf, item, renderer, S.tex);
+        if (seq !== S.muscleSeq) { if (api.dispose) api.dispose(); disposeScene(gltf.scene); return; }
+        apis.push(api); group.add(gltf.scene);
+        gltf.scene.traverse(function (o) {
+          if (o.isMesh && o.userData.h3yLayer === 'muscle') {
+            o.castShadow = true; o.receiveShadow = true; o.userData.slug = item.slug; pickables.push(o);
+          }
+        });
+        if (gltf.animations && gltf.animations.length) {
+          var mixer = new THREE.AnimationMixer(gltf.scene);
+          // Authored animation only; no invented contraction or attachment weights.
+          mixer.clipAction(gltf.animations[0]).play(); mixers.push({ mixer: mixer, root: gltf.scene });
+        }
+      } catch (e) {
+        if (gltf) disposeScene(gltf.scene);
+        if (seq === S.muscleSeq) failures.push(item.slug + ': ' + e.message);
+      }
+    }));
+    if (seq !== S.muscleSeq) { mixers.forEach(function (m) { m.mixer.stopAllAction(); m.mixer.uncacheRoot(m.root); }); return; }
+    holder.add(group);
+    S.mixer = { update: function (dt) {
+      mixers.forEach(function (m) { m.mixer.update(dt); });
+      apis.forEach(function (api) { if (api.update) api.update(dt); });
+    }, stop: function () { mixers.forEach(function (m) { m.mixer.stopAllAction(); m.mixer.uncacheRoot(m.root); }); } };
+    updateSceneBudget(); applyShadow(); notifyMotion();
+    if (failures.length) { console.warn('Muscle layer', failures); statusEl.textContent = '근육 로드 실패: ' + failures.length; }
+  }
   function setTissue(kind, on) {
     S.tissue[kind] = !!on;
     try { localStorage.setItem('h3y-skel-tissue', JSON.stringify(S.tissue)); } catch (e) {}
     loadTissue();
+    updateSceneBudget(); applyShadow();
   }
 
   function updateTissueUI() {
@@ -664,6 +760,11 @@
                  tris: m.tris, bytes: m.bytes, url: m.url, tissue: m.tissue || null };
       });
     }
+    var source = S.mode === 'bones' ? d.bones : S.mode === 'modules' ? d.modules : S.mode === 'regions' ? d.regions : d.masters;
+    arr.forEach(function (item, i) {
+      var original = source.find(function (x) { return (x.slug || x.key) === item.slug; });
+      if (original) { item.muscle = original.muscle || []; item.contentHash = original.contentHash; }
+    });
     var q = (S.mode === 'master' ? '' : S.q).trim().toLowerCase();
     if (q) {
       arr = arr.filter(function (it) {
@@ -1012,6 +1113,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-tissue]'), function (b) {
     b.addEventListener('click', function () { setTissue(b.dataset.tissue, !S.tissue[b.dataset.tissue]); });
   });
+  if ($('muscleBtn')) $('muscleBtn').addEventListener('click', function () { S.muscleOn = !S.muscleOn; if (S.current) loadMuscle(); });
   if ($('shadowBtn')) $('shadowBtn').addEventListener('click', function () { setShadow(!S.shadow); });
   $('prev').addEventListener('click', function () { step(-1); });
   $('next').addEventListener('click', function () { step(1); });
@@ -1067,7 +1169,12 @@
   };
 
   // ---------- 렌더 루프 ----------
-  function tick() {
+  var lastFrame = 0;
+  function tick(now) {
+    now = typeof now === 'number' ? now : performance.now();
+    var dt = lastFrame ? Math.max(0, Math.min((now - lastFrame) / 1000, 0.1)) : 0;
+    lastFrame = now;
+    if (S.mixer) S.mixer.update(dt);
     if (ptrs.size === 0 && (Math.abs(vYaw) > 1e-5 || Math.abs(vPitch) > 1e-5)) {
       camState.tYaw += vYaw;
       camState.tPitch = Math.max(-1.45, Math.min(1.45, camState.tPitch + vPitch));
@@ -1108,6 +1215,8 @@
     })
     .then(function (data) {
       S.data = data;
+      S.contentHashes = data.contentHashes || {};
+      (data.muscles || []).forEach(function (m) { S.muscleBySlug[m.slug] = m; });
       data.bones.forEach(function (b) { S.boneBySlug[b.slug] = b; });
       buildRegionSelect();
       var deep = readHash();

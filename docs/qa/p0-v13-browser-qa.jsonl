@@ -1,0 +1,6 @@
+{"integration":{"muscles":10,"reference":8,"hidden":true,"jaw":true,"bones":57,"compiled":true,"textures":[2048,2048,2048,2048,2048,2048,2048],"fiber":true,"amount":0,"sliderDisabled":false,"origin":8,"insertion":2,"errors":[]}}
+{"surfaceAmount":0.75,"positionsUnchanged":true}
+{"pc":{"gpu":"ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11)","dpr":1,"triangles":1740368},"raf":{"fps":28.154943008946002,"frames":62,"ms":2202.1000000000004}}
+{"toggle":"PASS"}
+{"mobileEmulation":{"gpu":"ANGLE (Intel, Intel(R) UHD Graphics 630 (0x00009BC8) Direct3D11 vs_5_0 ps_5_0, D3D11)","dpr":2,"triangles":1740368},"activeDpr":1.35,"raf":{"fps":15.655752370728214,"frames":35,"ms":2235.6000000000004}}
+{"status":"PASS"}

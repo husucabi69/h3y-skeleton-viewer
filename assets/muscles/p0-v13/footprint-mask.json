@@ -1,0 +1,11068 @@
+{
+ "schema": "h3y.p0.enthesis-footprint-mask/v2",
+ "message_id": "SOLOMON-P0-20261129-010 v1.3",
+ "generated_kst": "2026-11-29 17:31:10",
+ "status": "STRUCTURAL_MASK — 기하 검증용, 임상 승인 아님",
+ "frame": "H3Y-FULLSKEL-FRAME-v1 (meter, +X right / +Y anterior / +Z superior)",
+ "source_glb": {
+  "file": "P0_longus_capitis_both.glb",
+  "path": "P0_longus_capitis_both.glb",
+  "sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+  "bytes": 13753176,
+  "root_node": {
+   "node_index": 18,
+   "name": "H3Y_P0_ZUP_ROOT",
+   "rotation": [
+    -0.7071067811865476,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "note": "정점 좌표는 GLB 에 저장된 Z-up 소스 프레임 그대로다. 월드 좌표는 root_node.rotation(-90° X) 만 적용한다(스케일·이동 없음)."
+ },
+ "contract": {
+  "triangle_ids": "해당 노드/프리미티브의 0-기준 삼각형 인덱스(인덱스 버퍼 3개 단위).",
+  "sample_point": "point_m = Σ barycentric[i] · POSITION[triangle[i]] (float64 계산).",
+  "barycentric": "모두 >= 0, 합 = 1, 삼각형 내부(경계 포함) 대표점.",
+  "reconstruction_tolerance_mm": 0.0001,
+  "area_mm2": "GLB POSITION 으로 계산한 삼각형 면적 합 (m² → mm² 환산).",
+  "connected_components": "삼각형 간선(정점 인덱스) 공유 기준 연결요소 수. 1 이어야 한다.",
+  "boundary_edges": "삼각형 집합에서 한 번만 쓰인 간선 수(부착면 외곽).",
+  "candidate_slab_mm": "부착점 접평면에서 법선 방향 ±1.5mm 슬랩 안의 삼각형만 후보로 둔다(골 반대면·반대 격자 배제)."
+ },
+ "sites": {
+  "R_OCC": {
+   "side": "R",
+   "level": "OCC",
+   "bone_node": "occipital_bone",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 0,
+   "mesh_index": 0,
+   "mesh_name": "occipital_bone",
+   "primitive_index": 0,
+   "pos_accessor": 0,
+   "idx_accessor": 2,
+   "node_count": 19,
+   "triangle_total": 49800,
+   "triangles": [
+    30600,
+    5901,
+    43050,
+    18150,
+    30601,
+    30207,
+    43251,
+    18351,
+    17972,
+    30602,
+    5308,
+    43052,
+    5304,
+    43051,
+    18152,
+    5702,
+    5700,
+    42657,
+    30801,
+    42872,
+    18151,
+    42658,
+    5701,
+    17757,
+    30422,
+    42654,
+    5307,
+    30208,
+    17758,
+    30204
+   ],
+   "triangle_count": 30,
+   "samples": [
+    {
+     "triangle": 30600,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.005517927,
+      0.083504005,
+      -0.075483358
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5901,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.004876813,
+      0.083879623,
+      -0.074896952
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43050,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.004828623,
+      0.083237086,
+      -0.076092968
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18150,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.003552192,
+      0.083245737,
+      -0.075954595
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30601,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.003627557,
+      0.082880286,
+      -0.076386002
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30207,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.006771713,
+      0.083446955,
+      -0.075195079
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43251,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.00345794,
+      0.084025887,
+      -0.074884061
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18351,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.002655628,
+      0.08362459,
+      -0.075398657
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17972,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.005993799,
+      0.084272367,
+      -0.073993984
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30602,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.002729365,
+      0.082682434,
+      -0.076314439
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5308,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.007481182,
+      0.083663777,
+      -0.074404609
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43052,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.002750368,
+      0.082112029,
+      -0.076552969
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5304,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.007406533,
+      0.084113842,
+      -0.073736953
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43051,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.00487164,
+      0.082548488,
+      -0.077020158
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18152,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.001807057,
+      0.08184108,
+      -0.076355956
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5702,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.004012928,
+      0.081881507,
+      -0.077027111
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5700,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.006193527,
+      0.08294256,
+      -0.076818287
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 42657,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.007550559,
+      0.083151905,
+      -0.075777814
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30801,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.003382341,
+      0.084754234,
+      -0.073959687
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 42872,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.006425938,
+      0.08489693,
+      -0.073027656
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18151,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.004832993,
+      0.082178327,
+      -0.077244923
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 42658,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.00909785,
+      0.083466059,
+      -0.074015312
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5701,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.00628686,
+      0.082681391,
+      -0.077295945
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17757,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.007311349,
+      0.082996755,
+      -0.076597351
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30422,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.004732175,
+      0.085329035,
+      -0.073011876
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 42654,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.009285775,
+      0.08436635,
+      -0.072561561
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5307,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.009123427,
+      0.083064208,
+      -0.075252813
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30208,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.009451552,
+      0.083157414,
+      -0.074568906
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17758,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.010072177,
+      0.083532169,
+      -0.073335007
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30204,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.01005202,
+      0.083904386,
+      -0.072789069
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 54.6637,
+    "actual_triangle_area_mm2": 44.6703,
+    "area_ratio_actual_over_intended": 0.8172,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     30
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 1.048134,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 16,
+    "sample_count": 30,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 1.0,
+    "footprint_frame": {
+     "anchor_m": [
+      0.0049013,
+      0.083619763,
+      -0.0753085
+     ],
+     "normal": [
+      0.02379,
+      0.839124,
+      -0.54342
+     ],
+     "u_axis": [
+      -0.428448,
+      0.499681,
+      0.752828
+     ],
+     "v_axis": [
+      0.903253,
+      0.214917,
+      0.371409
+     ],
+     "half_u_mm": 3.0,
+     "half_v_mm": 5.8
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "R_C3": {
+   "side": "R",
+   "level": "C3",
+   "bone_node": "vertebra_C03",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 3,
+   "mesh_index": 3,
+   "mesh_name": "vertebra_C03",
+   "primitive_index": 0,
+   "pos_accessor": 9,
+   "idx_accessor": 11,
+   "node_count": 19,
+   "triangle_total": 32480,
+   "triangles": [
+    151,
+    24511,
+    4098,
+    45,
+    2180,
+    26540,
+    4217,
+    10300,
+    16391,
+    4313,
+    22481,
+    30601,
+    14360,
+    18420,
+    8271,
+    30600,
+    2280,
+    20457,
+    6240,
+    20450,
+    14361,
+    20451,
+    28577,
+    22480,
+    6241,
+    12330,
+    28570,
+    24405,
+    8165,
+    10298,
+    28458,
+    18419,
+    26538,
+    12433
+   ],
+   "triangle_count": 34,
+   "samples": [
+    {
+     "triangle": 151,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024053474,
+      0.07948625,
+      -0.127157312
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24511,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023916444,
+      0.079407295,
+      -0.127373163
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4098,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024537817,
+      0.079456843,
+      -0.12746956
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 45,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024643346,
+      0.079463898,
+      -0.127320578
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2180,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024399444,
+      0.079511378,
+      -0.126897022
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26540,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024711719,
+      0.079451196,
+      -0.126913534
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4217,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024005699,
+      0.079599476,
+      -0.126480965
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10300,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024635812,
+      0.079453995,
+      -0.126603274
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16391,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02322424,
+      0.079429222,
+      -0.126832986
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4313,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023621437,
+      0.079570576,
+      -0.126618152
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22481,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023189439,
+      0.079323525,
+      -0.127062201
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30601,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023703787,
+      0.079209133,
+      -0.127703274
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14360,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024832585,
+      0.07938462,
+      -0.126579842
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18420,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025138401,
+      0.079364984,
+      -0.127347551
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8271,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024313217,
+      0.079327485,
+      -0.12787791
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30600,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025139725,
+      0.07931434,
+      -0.1269111
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2280,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023654952,
+      0.079639312,
+      -0.126334812
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20457,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024301005,
+      0.079539091,
+      -0.126255672
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6240,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025299724,
+      0.079311233,
+      -0.127272025
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20450,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024702602,
+      0.079388089,
+      -0.126247561
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14361,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023667988,
+      0.07909694,
+      -0.127866803
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20451,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023155761,
+      0.079021301,
+      -0.127540266
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28577,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023932235,
+      0.079638399,
+      -0.126049001
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22480,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025431556,
+      0.079212142,
+      -0.126976702
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6241,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024343123,
+      0.079241169,
+      -0.128123336
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12330,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02529209,
+      0.079208271,
+      -0.1266823
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28570,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025004983,
+      0.079272218,
+      -0.126366738
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24405,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025198976,
+      0.079375514,
+      -0.127753638
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8165,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025389494,
+      0.079331486,
+      -0.127716191
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10298,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023423123,
+      0.078883987,
+      -0.127920287
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28458,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024992136,
+      0.079367969,
+      -0.128074532
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18419,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025459396,
+      0.079120287,
+      -0.126660015
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26538,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022876931,
+      0.078811768,
+      -0.127517413
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12433,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022800564,
+      0.079521976,
+      -0.126287231
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 6.1587,
+    "area_ratio_actual_over_intended": 1.0998,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     34
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 22.312952,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 24,
+    "sample_count": 34,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9706,
+    "footprint_frame": {
+     "anchor_m": [
+      0.024108878,
+      0.079507969,
+      -0.127080405
+     ],
+     "normal": [
+      0.011207,
+      0.988411,
+      -0.151388
+     ],
+     "u_axis": [
+      -0.987163,
+      0.035059,
+      0.15582
+     ],
+     "v_axis": [
+      0.159322,
+      0.147699,
+      0.976116
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "R_C4": {
+   "side": "R",
+   "level": "C4",
+   "bone_node": "vertebra_C04",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 4,
+   "mesh_index": 4,
+   "mesh_name": "vertebra_C04",
+   "primitive_index": 0,
+   "pos_accessor": 12,
+   "idx_accessor": 14,
+   "node_count": 19,
+   "triangle_total": 38560,
+   "triangles": [
+    187,
+    5008,
+    202,
+    5012,
+    33932,
+    24292,
+    5140,
+    29107,
+    17062,
+    9827,
+    29122,
+    19482,
+    14780,
+    34060,
+    12242,
+    26830,
+    36342,
+    31522,
+    33928,
+    19600,
+    21882,
+    7417,
+    21877,
+    36470,
+    5139,
+    19467,
+    7422,
+    26712,
+    14652,
+    9842,
+    2602,
+    29240,
+    9960,
+    2859,
+    14651,
+    14662,
+    33931,
+    5011,
+    7550,
+    26702,
+    14648,
+    24288,
+    24420,
+    24291,
+    2597,
+    31517,
+    36337,
+    17190,
+    2599,
+    12239,
+    448,
+    320
+   ],
+   "triangle_count": 52,
+   "samples": [
+    {
+     "triangle": 187,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022052487,
+      0.082231725,
+      -0.144050362
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5008,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022175365,
+      0.082134041,
+      -0.144293815
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 202,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021941201,
+      0.082081775,
+      -0.144261902
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5012,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021584976,
+      0.082320867,
+      -0.143636964
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33932,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021699963,
+      0.082395673,
+      -0.143484302
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24292,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022277379,
+      0.082330497,
+      -0.143852893
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5140,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021450672,
+      0.082096662,
+      -0.143938739
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 29107,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022595282,
+      0.082199094,
+      -0.144303931
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17062,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02227163,
+      0.082372826,
+      -0.143670099
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9827,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022663512,
+      0.082239945,
+      -0.144190477
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 29122,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022301125,
+      0.081909857,
+      -0.144689027
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19482,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022012312,
+      0.081822552,
+      -0.144613961
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14780,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021593398,
+      0.081818335,
+      -0.144333148
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34060,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021299846,
+      0.08194538,
+      -0.144003347
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12242,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022618341,
+      0.08232056,
+      -0.143834697
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26830,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021525968,
+      0.081673312,
+      -0.144399429
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 36342,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021949627,
+      0.08244686,
+      -0.14329841
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31522,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022671113,
+      0.082323984,
+      -0.143717332
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33928,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022786761,
+      0.082007893,
+      -0.144759614
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19600,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02185728,
+      0.081545158,
+      -0.144737009
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21882,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02235322,
+      0.082400846,
+      -0.143317305
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7417,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022988452,
+      0.082192373,
+      -0.144312905
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21877,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022950222,
+      0.082230895,
+      -0.144139908
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 36470,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.0209872,
+      0.081684709,
+      -0.143962376
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5139,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021015701,
+      0.082328475,
+      -0.143283369
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19467,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022996656,
+      0.082071649,
+      -0.144676076
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7422,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022015912,
+      0.082460735,
+      -0.14312177
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26712,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022310592,
+      0.081681844,
+      -0.144933801
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14652,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021351378,
+      0.082469579,
+      -0.143069234
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9842,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022714743,
+      0.081824221,
+      -0.144999985
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2602,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022999362,
+      0.082242356,
+      -0.143891323
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 29240,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021655544,
+      0.081383281,
+      -0.144677274
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9960,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.021262638,
+      0.081383057,
+      -0.144346856
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2859,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.020943674,
+      0.082167096,
+      -0.143495085
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14651,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022349455,
+      0.082398673,
+      -0.143144691
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14662,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02222222,
+      0.081552853,
+      -0.144986661
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33931,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022687553,
+      0.082317026,
+      -0.14339325
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5011,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022973138,
+      0.082246738,
+      -0.143733706
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7550,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.020896629,
+      0.081498024,
+      -0.143981978
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26702,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02138849,
+      0.082509568,
+      -0.142885404
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14648,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023111363,
+      0.081981371,
+      -0.144886652
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24288,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02287645,
+      0.081882332,
+      -0.144988671
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24420,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.020676379,
+      0.081937574,
+      -0.143540261
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24291,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022800678,
+      0.0822643,
+      -0.143318953
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2597,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023271743,
+      0.082159242,
+      -0.144135462
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31517,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023315471,
+      0.082136205,
+      -0.144321881
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 36337,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023353858,
+      0.082073409,
+      -0.144628897
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17190,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.020648393,
+      0.081798994,
+      -0.14361953
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2599,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023228823,
+      0.08216602,
+      -0.143884486
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12239,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023071457,
+      0.082172827,
+      -0.143494621
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 448,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.020742346,
+      0.082257886,
+      -0.143221591
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 320,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022019815,
+      0.081197044,
+      -0.145050135
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 6.368,
+    "area_ratio_actual_over_intended": 1.1372,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     52
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 20.205643,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 28,
+    "sample_count": 52,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9615,
+    "footprint_frame": {
+     "anchor_m": [
+      0.021961013,
+      0.082209295,
+      -0.144056926
+     ],
+     "normal": [
+      -0.107303,
+      0.933184,
+      -0.343007
+     ],
+     "u_axis": [
+      -0.768505,
+      0.141034,
+      0.624107
+     ],
+     "v_axis": [
+      0.630782,
+      0.330571,
+      0.702023
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "R_C5": {
+   "side": "R",
+   "level": "C5",
+   "bone_node": "vertebra_C05",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 5,
+   "mesh_index": 5,
+   "mesh_name": "vertebra_C05",
+   "primitive_index": 0,
+   "pos_accessor": 15,
+   "idx_accessor": 17,
+   "node_count": 19,
+   "triangle_total": 35136,
+   "triangles": [
+    66,
+    76,
+    26418,
+    4475,
+    17634,
+    26428,
+    4459,
+    13243,
+    68,
+    8850,
+    30827,
+    17644,
+    8860,
+    24222,
+    22043,
+    30811,
+    69,
+    26420,
+    13242,
+    17635,
+    2435,
+    24223,
+    13259,
+    17636,
+    6654,
+    24232,
+    33006,
+    6664,
+    8852,
+    15455,
+    26419,
+    30810,
+    33016,
+    67,
+    4458,
+    17637,
+    26421,
+    24239,
+    6656,
+    24224,
+    13252,
+    19830,
+    33008,
+    33023,
+    19840,
+    11063,
+    19832,
+    15438,
+    22026,
+    22027,
+    13244,
+    33007,
+    17651,
+    24225,
+    13245,
+    28787,
+    28616,
+    15440,
+    15448,
+    8851,
+    11048,
+    30820,
+    28614,
+    2264,
+    11046,
+    8853,
+    4461,
+    30813,
+    6671,
+    22028,
+    30812,
+    22036,
+    28624,
+    70,
+    17638,
+    28631,
+    15439,
+    11219,
+    6655,
+    4463,
+    26422,
+    11056,
+    26435,
+    33009,
+    2262,
+    4468,
+    20003,
+    20001,
+    19847,
+    24226,
+    13246,
+    8867
+   ],
+   "triangle_count": 92,
+   "samples": [
+    {
+     "triangle": 66,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023530124,
+      0.083083495,
+      -0.162999241
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 76,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023673613,
+      0.082931932,
+      -0.162977228
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26418,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023444094,
+      0.083041026,
+      -0.163243003
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4475,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023714632,
+      0.082911026,
+      -0.162792914
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17634,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023252864,
+      0.083218075,
+      -0.163146198
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26428,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023788332,
+      0.082726615,
+      -0.163188938
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4459,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02342479,
+      0.083284577,
+      -0.162773969
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13243,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023143445,
+      0.083413479,
+      -0.162885794
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 68,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023641788,
+      0.083044567,
+      -0.162635647
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8850,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02351577,
+      0.082873885,
+      -0.163442977
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30827,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023870091,
+      0.082666822,
+      -0.16277658
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17644,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023680783,
+      0.082753376,
+      -0.163396291
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8860,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023948327,
+      0.082551188,
+      -0.16315656
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24222,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023182059,
+      0.083135018,
+      -0.163355462
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22043,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023967201,
+      0.082545347,
+      -0.162961284
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30811,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023229949,
+      0.083467965,
+      -0.162700096
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 69,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023530553,
+      0.083255718,
+      -0.162527522
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26420,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02370201,
+      0.082925742,
+      -0.162485717
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13242,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023006201,
+      0.083208172,
+      -0.163318234
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17635,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022888463,
+      0.083378479,
+      -0.163048044
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2435,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02343648,
+      0.083374906,
+      -0.162542878
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24223,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022952719,
+      0.083499672,
+      -0.162827393
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13259,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023907085,
+      0.082570347,
+      -0.162602795
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17636,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023817099,
+      0.082694848,
+      -0.162504137
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6654,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.0234546,
+      0.08280418,
+      -0.163631516
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24232,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023819353,
+      0.082568374,
+      -0.163507834
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33006,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023247059,
+      0.082934809,
+      -0.163627677
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6664,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024107278,
+      0.082376369,
+      -0.163242098
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8852,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023656831,
+      0.082991478,
+      -0.162350988
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15455,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024101088,
+      0.082362645,
+      -0.162862027
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26419,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022622551,
+      0.083492061,
+      -0.162847064
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30810,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022888974,
+      0.083133565,
+      -0.163463121
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33016,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024074085,
+      0.082360061,
+      -0.163448455
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 67,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022518559,
+      0.083346792,
+      -0.163036026
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4458,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02266267,
+      0.083198229,
+      -0.163316986
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17637,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023574651,
+      0.083175602,
+      -0.162299987
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26421,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023491422,
+      0.083355496,
+      -0.162284955
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24239,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02400403,
+      0.082380796,
+      -0.162498211
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6656,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023668542,
+      0.082915021,
+      -0.162245594
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24224,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023818474,
+      0.082627349,
+      -0.162344621
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13252,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023792089,
+      0.082500108,
+      -0.163669024
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19830,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023590535,
+      0.082613613,
+      -0.163744546
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33008,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023744858,
+      0.082707452,
+      -0.162217638
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33023,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02412504,
+      0.082280824,
+      -0.162655883
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19840,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024275857,
+      0.082217872,
+      -0.163123628
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11063,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024252095,
+      0.082211199,
+      -0.162934387
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19832,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02361609,
+      0.083000739,
+      -0.162154894
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15438,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023141079,
+      0.082880588,
+      -0.163777957
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22026,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022957516,
+      0.082941324,
+      -0.16375329
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22027,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02313152,
+      0.083719267,
+      -0.162315739
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13244,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023881881,
+      0.082444732,
+      -0.16224757
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33007,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022851788,
+      0.083748504,
+      -0.162419435
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17651,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023976403,
+      0.082320758,
+      -0.162301322
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24225,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023526909,
+      0.083254961,
+      -0.162138766
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13245,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02355558,
+      0.083154405,
+      -0.16210326
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28787,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02329544,
+      0.083647511,
+      -0.16222303
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28616,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02363547,
+      0.08287997,
+      -0.162069581
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15440,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023739188,
+      0.082620475,
+      -0.162086928
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15448,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024272423,
+      0.082170752,
+      -0.163514672
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8851,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022500533,
+      0.083684255,
+      -0.162515612
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11048,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023677272,
+      0.082732516,
+      -0.162040353
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30820,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023959129,
+      0.082298491,
+      -0.163748495
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28614,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023468829,
+      0.082570381,
+      -0.163913809
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2264,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023588886,
+      0.082951579,
+      -0.161990104
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11046,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02326322,
+      0.082700851,
+      -0.163925229
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8853,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023397624,
+      0.083541863,
+      -0.162068546
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4461,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023553612,
+      0.083058794,
+      -0.161976626
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30813,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023526686,
+      0.083169351,
+      -0.161992876
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6671,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024268806,
+      0.082052205,
+      -0.162508406
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22028,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023769719,
+      0.082453698,
+      -0.161976879
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30812,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023864396,
+      0.082351387,
+      -0.162068088
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22036,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024299581,
+      0.082083547,
+      -0.163643537
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28624,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02449886,
+      0.082029843,
+      -0.163226407
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 70,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023568498,
+      0.082946238,
+      -0.161910713
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17638,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023647716,
+      0.082704977,
+      -0.16192485
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28631,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024425713,
+      0.082019265,
+      -0.162828341
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15439,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022955041,
+      0.083831309,
+      -0.162235502
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11219,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023155252,
+      0.083816367,
+      -0.162085881
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6655,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022577332,
+      0.083845421,
+      -0.162265738
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4463,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023533172,
+      0.08305415,
+      -0.161893601
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26422,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023582778,
+      0.08282843,
+      -0.161850497
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11056,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024491368,
+      0.082025104,
+      -0.163385294
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26435,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024090274,
+      0.082091563,
+      -0.162187209
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33009,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023433977,
+      0.083430482,
+      -0.161936034
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2262,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023680454,
+      0.082291636,
+      -0.163990743
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4468,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023924154,
+      0.082175976,
+      -0.163893921
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20003,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023323911,
+      0.083666807,
+      -0.16203874
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20001,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.022240793,
+      0.083687057,
+      -0.162423177
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19847,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024437381,
+      0.081912484,
+      -0.16256243
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24226,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02365438,
+      0.082571421,
+      -0.161827566
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13246,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023713917,
+      0.082428796,
+      -0.161835378
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8867,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024222136,
+      0.081998487,
+      -0.162288524
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 6.0122,
+    "area_ratio_actual_over_intended": 1.0736,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     92
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 21.886775,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 28,
+    "sample_count": 92,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9891,
+    "footprint_frame": {
+     "anchor_m": [
+      0.023554346,
+      0.083045668,
+      -0.163034513
+     ],
+     "normal": [
+      0.664264,
+      0.680444,
+      -0.309434
+     ],
+     "u_axis": [
+      -0.683255,
+      0.720605,
+      0.117862
+     ],
+     "v_axis": [
+      0.303178,
+      0.133131,
+      0.943588
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "R_C6": {
+   "side": "R",
+   "level": "C6",
+   "bone_node": "vertebra_C06",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 6,
+   "mesh_index": 6,
+   "mesh_name": "vertebra_C06",
+   "primitive_index": 0,
+   "pos_accessor": 18,
+   "idx_accessor": 20,
+   "node_count": 19,
+   "triangle_total": 37984,
+   "triangles": [
+    11962,
+    16710,
+    23832,
+    33328,
+    30954,
+    2466,
+    2467,
+    21459,
+    14336,
+    35702,
+    4840,
+    30955,
+    40,
+    28528,
+    98,
+    19032,
+    9536,
+    26206,
+    9589,
+    21458,
+    94,
+    28586,
+    7162,
+    2469,
+    21476,
+    7214,
+    7215,
+    21406,
+    2484,
+    93,
+    26154,
+    11963,
+    19090,
+    35650,
+    9594,
+    30972,
+    28581,
+    28582,
+    19084,
+    9590,
+    30957,
+    30902,
+    4861,
+    14284,
+    9588,
+    21461,
+    7220,
+    28580,
+    35703,
+    16658,
+    26212,
+    16711,
+    35708,
+    19086,
+    11910,
+    7216,
+    11965,
+    21460,
+    11980,
+    33276,
+    19085,
+    21464,
+    33349,
+    7217,
+    23780,
+    92,
+    26207,
+    26208,
+    35704,
+    21407,
+    16716,
+    9591,
+    14342,
+    4788,
+    16713,
+    30903,
+    2415,
+    23853,
+    23833,
+    30956,
+    14357,
+    35705,
+    30960
+   ],
+   "triangle_count": 83,
+   "samples": [
+    {
+     "triangle": 11962,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025375653,
+      0.085276152,
+      -0.176251782
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16710,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025456718,
+      0.085193355,
+      -0.176236153
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23832,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025404862,
+      0.085263022,
+      -0.176043097
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33328,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025512067,
+      0.085103506,
+      -0.176117409
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30954,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025373748,
+      0.085228053,
+      -0.176432436
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2466,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025249812,
+      0.085316351,
+      -0.176451262
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2467,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025116483,
+      0.085439348,
+      -0.176309466
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21459,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025236205,
+      0.085423687,
+      -0.17606857
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14336,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025617596,
+      0.08493497,
+      -0.176305549
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35702,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025560423,
+      0.08502606,
+      -0.176434429
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4840,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025444506,
+      0.085150436,
+      -0.175919434
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30955,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025073832,
+      0.085524544,
+      -0.176052108
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 40,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025460811,
+      0.085063898,
+      -0.175876077
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28528,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025576638,
+      0.084876951,
+      -0.17605583
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 98,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025024185,
+      0.085438245,
+      -0.176450577
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19032,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025650717,
+      0.084833169,
+      -0.176271984
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9536,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025591193,
+      0.084752774,
+      -0.176022446
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26206,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025660872,
+      0.084851451,
+      -0.176481141
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9589,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025256737,
+      0.085413033,
+      -0.17582996
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21458,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025471474,
+      0.085037471,
+      -0.176669938
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 94,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025235275,
+      0.085243988,
+      -0.176654385
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28586,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024817545,
+      0.085541057,
+      -0.176345501
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7162,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025678028,
+      0.08455786,
+      -0.176154347
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2469,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025097338,
+      0.08532008,
+      -0.176664541
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21476,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025473512,
+      0.084847108,
+      -0.175782027
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7214,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025564154,
+      0.084946315,
+      -0.176637171
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7215,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025168164,
+      0.085491511,
+      -0.175843447
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21406,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025655624,
+      0.084453898,
+      -0.17606418
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2484,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02534271,
+      0.085151716,
+      -0.175645417
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 93,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025316341,
+      0.085293666,
+      -0.17572139
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26154,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025735711,
+      0.08464285,
+      -0.176402532
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11963,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024886378,
+      0.085638374,
+      -0.1758525
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19090,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024768368,
+      0.085646465,
+      -0.17599567
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35650,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025778562,
+      0.084458786,
+      -0.176394131
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9594,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024674827,
+      0.085523053,
+      -0.176527519
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30972,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025320206,
+      0.085056302,
+      -0.175537944
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28581,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025213094,
+      0.085424202,
+      -0.175656101
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28582,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025315726,
+      0.08507882,
+      -0.176855523
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19084,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025751149,
+      0.084646877,
+      -0.176621212
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9590,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02544345,
+      0.084956767,
+      -0.176863702
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30957,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024989792,
+      0.085281442,
+      -0.176874116
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30902,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025781683,
+      0.084205563,
+      -0.176277427
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4861,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025249338,
+      0.085294861,
+      -0.175546687
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14284,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025793534,
+      0.084539657,
+      -0.176579822
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9588,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025652947,
+      0.084749158,
+      -0.176785998
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21461,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024779985,
+      0.08540399,
+      -0.176784325
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7220,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024422293,
+      0.085571886,
+      -0.176511269
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28580,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025744163,
+      0.084597889,
+      -0.176790431
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35703,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024941401,
+      0.08564055,
+      -0.175564928
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16658,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025868472,
+      0.084245586,
+      -0.176540563
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26212,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024521393,
+      0.085714222,
+      -0.175909016
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16711,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024786165,
+      0.085708862,
+      -0.175576771
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35708,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024270402,
+      0.085692476,
+      -0.176129451
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19086,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025195435,
+      0.085048507,
+      -0.17705765
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11910,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025867382,
+      0.084137054,
+      -0.176466877
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7216,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025526658,
+      0.084764243,
+      -0.177003017
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11965,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025035065,
+      0.085139703,
+      -0.177087232
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21460,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025641515,
+      0.084649658,
+      -0.176956896
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11980,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025171786,
+      0.085116886,
+      -0.175265569
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33276,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025874209,
+      0.084325483,
+      -0.176720878
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19085,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025007172,
+      0.085551632,
+      -0.175334442
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21464,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024310809,
+      0.085504366,
+      -0.176790914
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33349,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025073844,
+      0.085402477,
+      -0.175253762
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7217,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02467769,
+      0.085342636,
+      -0.177014275
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23780,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025936493,
+      0.084123611,
+      -0.176712964
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 92,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025843288,
+      0.084325911,
+      -0.176947229
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26207,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024898578,
+      0.085645668,
+      -0.175320301
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26208,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02527673,
+      0.084869568,
+      -0.177206859
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35704,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025452771,
+      0.084676767,
+      -0.177212911
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21407,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025950616,
+      0.083905601,
+      -0.17657207
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16716,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023937659,
+      0.085733642,
+      -0.176032469
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9591,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.02445651,
+      0.085394673,
+      -0.17703644
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14342,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024377347,
+      0.085798706,
+      -0.175583741
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4788,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025910893,
+      0.084206597,
+      -0.176901877
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16713,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024948772,
+      0.085067079,
+      -0.177290995
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30903,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025974088,
+      0.083701511,
+      -0.176531507
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2415,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025846984,
+      0.083818438,
+      -0.176306095
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23853,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025057952,
+      0.085287581,
+      -0.175134249
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23833,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024527076,
+      0.085802756,
+      -0.175390776
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30956,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.025717157,
+      0.084386004,
+      -0.177143514
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14357,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024929315,
+      0.085542664,
+      -0.175125135
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35705,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.024772229,
+      0.085176694,
+      -0.17727394
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30960,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      0.023941891,
+      0.085564499,
+      -0.176693263
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 5.4228,
+    "area_ratio_actual_over_intended": 0.9684,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     83
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 23.566015,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 27,
+    "sample_count": 83,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.988,
+    "footprint_frame": {
+     "anchor_m": [
+      0.02538449,
+      0.085268721,
+      -0.176248194
+     ],
+     "normal": [
+      0.550136,
+      0.808771,
+      -0.20794
+     ],
+     "u_axis": [
+      -0.827393,
+      0.561604,
+      -0.004663
+     ],
+     "v_axis": [
+      0.113008,
+      0.174613,
+      0.978131
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "L_OCC": {
+   "side": "L",
+   "level": "OCC",
+   "bone_node": "occipital_bone",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 0,
+   "mesh_index": 0,
+   "mesh_name": "occipital_bone",
+   "primitive_index": 0,
+   "pos_accessor": 0,
+   "idx_accessor": 2,
+   "node_count": 19,
+   "triangle_total": 49800,
+   "triangles": [
+    31766,
+    32085,
+    31539,
+    6865,
+    19293,
+    31199,
+    44216,
+    18942,
+    6300,
+    19316,
+    6866,
+    43649,
+    44535,
+    43989,
+    7185,
+    19089,
+    44193,
+    19633,
+    32083,
+    44533,
+    44215,
+    7186,
+    6299,
+    19634,
+    19635,
+    6843,
+    6639,
+    32365,
+    31540,
+    31764,
+    7183,
+    31743,
+    43842,
+    18749,
+    44536,
+    31765,
+    19315,
+    44534,
+    32084,
+    43650,
+    6492,
+    32086,
+    44815,
+    19636,
+    19314,
+    44214,
+    19915
+   ],
+   "triangle_count": 47,
+   "samples": [
+    {
+     "triangle": 31766,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009484098,
+      0.083411986,
+      -0.073245068
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32085,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010185632,
+      0.083357004,
+      -0.072719757
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31539,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.008516746,
+      0.083582568,
+      -0.073570224
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6865,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010241661,
+      0.083620554,
+      -0.072214445
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19293,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009432126,
+      0.084118889,
+      -0.072062882
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31199,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.007867773,
+      0.084489067,
+      -0.072382568
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44216,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010372737,
+      0.082955191,
+      -0.073640157
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18942,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.007313881,
+      0.083870377,
+      -0.073548662
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6300,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.006728052,
+      0.084345601,
+      -0.073048349
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19316,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011260643,
+      0.082670577,
+      -0.073524999
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6866,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009928492,
+      0.082948452,
+      -0.074253472
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43649,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.006441673,
+      0.085650785,
+      -0.071829999
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44535,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011688931,
+      0.082861091,
+      -0.072520469
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43989,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.008648002,
+      0.083283935,
+      -0.074339531
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7185,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011956141,
+      0.082543255,
+      -0.073090467
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19089,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009243083,
+      0.083116993,
+      -0.074438941
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44193,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.00988241,
+      0.084452784,
+      -0.071423751
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19633,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011532664,
+      0.082476981,
+      -0.074042031
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32083,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010166215,
+      0.0828007,
+      -0.074764096
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44533,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011070457,
+      0.082567393,
+      -0.07459
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44215,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011627159,
+      0.083429508,
+      -0.07151469
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7186,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012739615,
+      0.082235184,
+      -0.073218279
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6299,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.007923173,
+      0.086145191,
+      -0.070873045
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19634,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012392656,
+      0.082212555,
+      -0.074125469
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19635,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012519068,
+      0.08276591,
+      -0.07197025
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6843,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009407385,
+      0.085342514,
+      -0.070914453
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6639,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.007886467,
+      0.083281213,
+      -0.074916352
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32365,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012969374,
+      0.082078159,
+      -0.073716874
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31540,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009093111,
+      0.083018677,
+      -0.075108785
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31764,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.009625074,
+      0.082868049,
+      -0.075301283
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7183,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011389397,
+      0.082457867,
+      -0.075189197
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31743,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011076874,
+      0.084289972,
+      -0.0709003
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43842,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.006421724,
+      0.083737514,
+      -0.074301249
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18749,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.004302034,
+      0.086201051,
+      -0.072029877
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44536,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.013432427,
+      0.082116606,
+      -0.072807185
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31765,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.011529773,
+      0.083841353,
+      -0.071039675
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19315,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012623335,
+      0.083008974,
+      -0.071409001
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44534,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012803644,
+      0.082090995,
+      -0.074603909
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32084,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.012221676,
+      0.082264908,
+      -0.07525623
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 43650,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.004361613,
+      0.084764296,
+      -0.073373282
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6492,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.007066504,
+      0.083413229,
+      -0.074852287
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32086,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.013298136,
+      0.082388664,
+      -0.072140716
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44815,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.013885487,
+      0.081817664,
+      -0.073629531
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19636,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.013953965,
+      0.081915262,
+      -0.072917012
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19314,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010792579,
+      0.082597015,
+      -0.075729197
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 44214,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.010046442,
+      0.082740038,
+      -0.075886718
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19915,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.014035776,
+      0.081810766,
+      -0.073301387
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 54.6637,
+    "actual_triangle_area_mm2": 55.9982,
+    "area_ratio_actual_over_intended": 1.0244,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     47
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 2.019981,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 21,
+    "sample_count": 47,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 1.0,
+    "footprint_frame": {
+     "anchor_m": [
+      -0.00880492,
+      0.083910376,
+      -0.072708136
+     ],
+     "normal": [
+      -0.282051,
+      0.817193,
+      -0.502636
+     ],
+     "u_axis": [
+      -0.337229,
+      0.406029,
+      0.849363
+     ],
+     "v_axis": [
+      0.898178,
+      0.409067,
+      0.16106
+     ],
+     "half_u_mm": 3.0,
+     "half_v_mm": 5.8
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "L_C3": {
+   "side": "L",
+   "level": "C3",
+   "bone_node": "vertebra_C03",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 3,
+   "mesh_index": 3,
+   "mesh_name": "vertebra_C03",
+   "primitive_index": 0,
+   "pos_accessor": 9,
+   "idx_accessor": 11,
+   "node_count": 19,
+   "triangle_total": 32480,
+   "triangles": [
+    20003,
+    9858,
+    28123,
+    11883,
+    7828,
+    7823,
+    17972,
+    32188,
+    26098,
+    24068,
+    20008,
+    9853,
+    15943,
+    17978,
+    26092,
+    32183,
+    13918,
+    15948,
+    24062,
+    3763,
+    28128,
+    9852,
+    7822,
+    30158,
+    32182,
+    11888,
+    20007,
+    22038,
+    1738,
+    26093,
+    1732,
+    22033,
+    13912,
+    28127,
+    9857,
+    20002,
+    24063,
+    3768,
+    7827,
+    3767,
+    5798,
+    1733,
+    17973,
+    22141,
+    11991,
+    15942,
+    28122,
+    11887,
+    1840,
+    11881,
+    22031,
+    26200,
+    18080,
+    16051,
+    30153,
+    5901,
+    3871,
+    13913,
+    11882
+   ],
+   "triangle_count": 59,
+   "samples": [
+    {
+     "triangle": 20003,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023506443,
+      0.079378957,
+      -0.127486071
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9858,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023650604,
+      0.079364049,
+      -0.127375918
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28123,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023241766,
+      0.079391612,
+      -0.127421219
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11883,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02325187,
+      0.079339891,
+      -0.127727758
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7828,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023901978,
+      0.079325745,
+      -0.127585813
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7823,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023644705,
+      0.079342117,
+      -0.127815505
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17972,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023040202,
+      0.079334165,
+      -0.12765098
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32188,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024105598,
+      0.079275995,
+      -0.127503827
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26098,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023500532,
+      0.079383262,
+      -0.127053119
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24068,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023958086,
+      0.07927542,
+      -0.127169425
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20008,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023970183,
+      0.079321668,
+      -0.127834249
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9853,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023852886,
+      0.079325998,
+      -0.127946611
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15943,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023428321,
+      0.079289637,
+      -0.128061818
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17978,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023672296,
+      0.079326477,
+      -0.126891121
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26092,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022735685,
+      0.079391015,
+      -0.127274638
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32183,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023596459,
+      0.079306083,
+      -0.128065633
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13918,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024191831,
+      0.079203741,
+      -0.127178006
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15948,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024359745,
+      0.079233181,
+      -0.127680866
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24062,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023044596,
+      0.079256316,
+      -0.127961101
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 3763,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022973064,
+      0.079461802,
+      -0.126890359
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28128,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024239585,
+      0.079286888,
+      -0.127968516
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9852,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022543523,
+      0.079349587,
+      -0.127346821
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7822,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022575844,
+      0.079243115,
+      -0.127698237
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30158,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024476597,
+      0.079148958,
+      -0.127403995
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32182,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022873276,
+      0.079180723,
+      -0.128071282
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11888,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024380745,
+      0.079253653,
+      -0.127889248
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20007,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024156663,
+      0.079166534,
+      -0.126927754
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22038,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024581816,
+      0.079171705,
+      -0.127693439
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1738,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023102704,
+      0.079459728,
+      -0.126709053
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26093,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02399587,
+      0.079302222,
+      -0.128206111
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1732,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022701961,
+      0.079480394,
+      -0.126772607
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22033,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023424357,
+      0.079227768,
+      -0.128306098
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13912,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023250528,
+      0.079201106,
+      -0.128274962
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28127,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024354483,
+      0.079068303,
+      -0.126853649
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9857,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023620987,
+      0.079299016,
+      -0.126585845
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 20002,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022357746,
+      0.079186343,
+      -0.127686465
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 24063,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023816491,
+      0.079269272,
+      -0.128378596
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 3768,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024337164,
+      0.079282781,
+      -0.128240123
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7827,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023865252,
+      0.079212764,
+      -0.126612911
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 3767,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024713932,
+      0.079006517,
+      -0.127192685
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5798,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024749851,
+      0.079052451,
+      -0.127416434
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1733,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02421806,
+      0.079291399,
+      -0.128322799
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17973,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023990902,
+      0.079271016,
+      -0.128464337
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22141,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024591853,
+      0.079229511,
+      -0.128076943
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11991,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024792925,
+      0.07914941,
+      -0.127902428
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15942,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022971923,
+      0.079078442,
+      -0.128392925
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28122,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022528813,
+      0.079028314,
+      -0.128137071
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11887,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024224906,
+      0.079039184,
+      -0.126549752
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1840,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024901432,
+      0.078927303,
+      -0.127221707
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11881,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022062664,
+      0.07927351,
+      -0.127296276
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 22031,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02227249,
+      0.079428452,
+      -0.126945065
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26200,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024761266,
+      0.078888793,
+      -0.126923099
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18080,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024436642,
+      0.078954192,
+      -0.126618871
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16051,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024784324,
+      0.079185976,
+      -0.128080655
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30153,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023665019,
+      0.079193238,
+      -0.128596665
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 5901,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024536897,
+      0.079266634,
+      -0.12840569
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 3871,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024979842,
+      0.079026878,
+      -0.127656724
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13913,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023798628,
+      0.07922397,
+      -0.128581665
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11882,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022793072,
+      0.07900875,
+      -0.12838695
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 5.8357,
+    "area_ratio_actual_over_intended": 1.0421,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     59
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 21.728963,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 27,
+    "sample_count": 59,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9831,
+    "footprint_frame": {
+     "anchor_m": [
+      -0.023496399,
+      0.079379147,
+      -0.127487094
+     ],
+     "normal": [
+      0.03445,
+      0.988341,
+      -0.148309
+     ],
+     "u_axis": [
+      0.988091,
+      -0.011415,
+      0.15345
+     ],
+     "v_axis": [
+      0.149968,
+      -0.151829,
+      -0.976964
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "L_C4": {
+   "side": "L",
+   "level": "C4",
+   "bone_node": "vertebra_C04",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 4,
+   "mesh_index": 4,
+   "mesh_name": "vertebra_C04",
+   "primitive_index": 0,
+   "pos_accessor": 12,
+   "idx_accessor": 14,
+   "node_count": 19,
+   "triangle_total": 38560,
+   "triangles": [
+    33415,
+    4495,
+    23775,
+    14137,
+    33417,
+    14135,
+    21366,
+    4497,
+    18957,
+    38237,
+    31006,
+    2086,
+    23777,
+    9317,
+    28596,
+    28597,
+    38236,
+    11726,
+    9316,
+    21367,
+    9315,
+    18955,
+    6914,
+    11727,
+    26187,
+    4659,
+    31007,
+    16554,
+    14134,
+    16546,
+    18956,
+    16547,
+    23776,
+    7067,
+    23939,
+    35834,
+    38235,
+    18954,
+    33416,
+    14136,
+    26185,
+    11725,
+    33414,
+    33579,
+    21374,
+    35827,
+    2087,
+    26184,
+    28604,
+    26186,
+    11889,
+    4494,
+    38234,
+    23774,
+    9314,
+    35826,
+    9479,
+    4496
+   ],
+   "triangle_count": 58,
+   "samples": [
+    {
+     "triangle": 33415,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022328374,
+      0.081900348,
+      -0.144120522
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4495,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022634452,
+      0.081762058,
+      -0.144410446
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23775,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022066351,
+      0.082029432,
+      -0.144101107
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14137,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022046479,
+      0.082036297,
+      -0.144296268
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33417,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022323082,
+      0.081911079,
+      -0.144549258
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14135,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022271762,
+      0.081890086,
+      -0.143909274
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21366,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02251976,
+      0.08174657,
+      -0.144002927
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4497,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022612565,
+      0.08177879,
+      -0.14458283
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18957,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021777947,
+      0.082135919,
+      -0.144210698
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 38237,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021833906,
+      0.08208758,
+      -0.1444741
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31006,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022849921,
+      0.0815877,
+      -0.144263297
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2086,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022884236,
+      0.081617724,
+      -0.144477751
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23777,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022398996,
+      0.081842488,
+      -0.144844705
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9317,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022143759,
+      0.081938662,
+      -0.144795703
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28596,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02250065,
+      0.081683399,
+      -0.143826036
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28597,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021592236,
+      0.082140694,
+      -0.144514451
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 38236,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022684498,
+      0.081486111,
+      -0.143802494
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11726,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023039277,
+      0.081430173,
+      -0.14426559
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9316,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023001188,
+      0.081350324,
+      -0.144077186
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21367,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021594425,
+      0.082081299,
+      -0.144754408
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9315,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021814906,
+      0.082121301,
+      -0.14380197
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18955,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022021258,
+      0.081971133,
+      -0.143612828
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6914,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022841479,
+      0.081652518,
+      -0.144823182
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11727,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022123419,
+      0.081891167,
+      -0.145003915
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26187,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02151099,
+      0.082237874,
+      -0.143870888
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4659,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023112078,
+      0.081497694,
+      -0.144698884
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 31007,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02191478,
+      0.081933944,
+      -0.145025589
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16554,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022621488,
+      0.081709625,
+      -0.145086052
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14134,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021370664,
+      0.08213224,
+      -0.144725678
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16546,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022241835,
+      0.08176199,
+      -0.143542796
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18956,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022543897,
+      0.081431753,
+      -0.143543124
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16547,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021332589,
+      0.082251847,
+      -0.144190792
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23776,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023200519,
+      0.081141334,
+      -0.144089138
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 7067,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023089486,
+      0.081516134,
+      -0.144870017
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23939,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023278926,
+      0.08131896,
+      -0.144485025
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35834,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022840016,
+      0.081621785,
+      -0.145066112
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 38235,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021796067,
+      0.082091704,
+      -0.143542791
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18954,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021122833,
+      0.082243243,
+      -0.144424472
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33416,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022994223,
+      0.081076253,
+      -0.143759454
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 14136,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022714476,
+      0.081226919,
+      -0.143554851
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26185,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022011549,
+      0.081906142,
+      -0.143425118
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11725,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021531048,
+      0.082229214,
+      -0.143658753
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33414,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02144848,
+      0.082034244,
+      -0.145012658
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 33579,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023378346,
+      0.08131738,
+      -0.144734804
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21374,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022344225,
+      0.081754136,
+      -0.145246178
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35827,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021250554,
+      0.082307761,
+      -0.143869899
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2087,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021931835,
+      0.081821498,
+      -0.14528393
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26184,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021086392,
+      0.082305013,
+      -0.144125815
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28604,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022586925,
+      0.081669307,
+      -0.145279028
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26186,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022269446,
+      0.081511573,
+      -0.143245908
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11889,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023463697,
+      0.081044567,
+      -0.144322746
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4494,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02171494,
+      0.081875245,
+      -0.145268362
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 38234,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02094654,
+      0.082248132,
+      -0.144463943
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23774,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02126446,
+      0.082031078,
+      -0.145096958
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9314,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021029602,
+      0.082142534,
+      -0.144811647
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35826,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022128514,
+      0.081709137,
+      -0.143276781
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9479,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023502053,
+      0.081138137,
+      -0.144526092
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4496,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023148962,
+      0.080735104,
+      -0.143629646
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 5.9796,
+    "area_ratio_actual_over_intended": 1.0678,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     58
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 20.718975,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 22,
+    "sample_count": 58,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9828,
+    "footprint_frame": {
+     "anchor_m": [
+      -0.022319296,
+      0.081926739,
+      -0.144311664
+     ],
+     "normal": [
+      -0.424358,
+      0.905444,
+      0.009598
+     ],
+     "u_axis": [
+      0.905484,
+      0.424381,
+      -0.000427
+     ],
+     "v_axis": [
+      -0.00446,
+      0.00851,
+      -0.999954
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "L_C5": {
+   "side": "L",
+   "level": "C5",
+   "bone_node": "vertebra_C05",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 5,
+   "mesh_index": 5,
+   "mesh_name": "vertebra_C05",
+   "primitive_index": 0,
+   "pos_accessor": 15,
+   "idx_accessor": 17,
+   "node_count": 19,
+   "triangle_total": 35136,
+   "triangles": [
+    6230,
+    1988,
+    32582,
+    6231,
+    23798,
+    28340,
+    10772,
+    1991,
+    1997,
+    6391,
+    17210,
+    4188,
+    8576,
+    12818,
+    21752,
+    15014,
+    19556,
+    32583,
+    34778,
+    30386,
+    34928,
+    30536,
+    28343,
+    4034,
+    25994,
+    23799,
+    4184,
+    26144,
+    28349,
+    10775,
+    21602,
+    32743,
+    8426,
+    12968,
+    4033,
+    17360,
+    1987,
+    30540,
+    1985,
+    30385,
+    12817,
+    15015,
+    28339,
+    19555,
+    15164,
+    28337,
+    19565,
+    23959,
+    10781,
+    23948,
+    19559,
+    21601,
+    19406,
+    10769,
+    10622,
+    10771,
+    8579,
+    19553,
+    15175,
+    17211,
+    17209,
+    32732,
+    26143,
+    12972,
+    21756,
+    21755,
+    15163,
+    8573,
+    26141,
+    8425,
+    28190,
+    8575,
+    23797,
+    34925,
+    12819,
+    34927,
+    34777,
+    15161,
+    21749,
+    21751,
+    6380,
+    25995,
+    10621,
+    17357,
+    34931,
+    32731,
+    26147,
+    34779,
+    32729,
+    23945,
+    17359,
+    30539,
+    17371,
+    12965,
+    30533,
+    6379,
+    26153,
+    30535,
+    4187,
+    8585,
+    23947,
+    26155,
+    12802,
+    6377,
+    12967,
+    25993,
+    32581,
+    4183,
+    23782,
+    28189,
+    1838,
+    17194,
+    4182,
+    4181,
+    34939,
+    30387,
+    17364,
+    8580,
+    12971,
+    4186,
+    6378,
+    12966,
+    23946,
+    17363,
+    34937,
+    19405,
+    15013,
+    1837,
+    6229,
+    32566,
+    30534,
+    32730,
+    19407,
+    17358
+   ],
+   "triangle_count": 134,
+   "samples": [
+    {
+     "triangle": 6230,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022537977,
+      0.082764354,
+      -0.162412608
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1988,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022642508,
+      0.082658527,
+      -0.162603566
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32582,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022397864,
+      0.082985862,
+      -0.162393877
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6231,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022530716,
+      0.082691409,
+      -0.162240556
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23798,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02242411,
+      0.082989546,
+      -0.162592007
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28340,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02260057,
+      0.082748949,
+      -0.162779721
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10772,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022497128,
+      0.082895419,
+      -0.162762005
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1991,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022801249,
+      0.082471012,
+      -0.162680516
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1997,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022659712,
+      0.082473779,
+      -0.162213039
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6391,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022852587,
+      0.082306241,
+      -0.162364582
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17210,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02233038,
+      0.083137786,
+      -0.162547648
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4188,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022915625,
+      0.082316661,
+      -0.162578328
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8576,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022461792,
+      0.082949119,
+      -0.162869558
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12818,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02231901,
+      0.083166592,
+      -0.162661992
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21752,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022377082,
+      0.083073003,
+      -0.162814328
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15014,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02229245,
+      0.083129089,
+      -0.162236242
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19556,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022719182,
+      0.082607341,
+      -0.162973857
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32583,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022359114,
+      0.082876828,
+      -0.162025359
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34778,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022248658,
+      0.083261702,
+      -0.162399504
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30386,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022251574,
+      0.083270941,
+      -0.162653683
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34928,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022534669,
+      0.0828418,
+      -0.163049439
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30536,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022364505,
+      0.083074422,
+      -0.162961667
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28343,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022923418,
+      0.082370547,
+      -0.1629261
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4034,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022244966,
+      0.083267398,
+      -0.16278049
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25994,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022210503,
+      0.08328345,
+      -0.162203858
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23799,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02228158,
+      0.083079246,
+      -0.162086342
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4184,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022282806,
+      0.083190835,
+      -0.162911639
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26144,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022656848,
+      0.082686954,
+      -0.163072433
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28349,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022583446,
+      0.082406084,
+      -0.161937257
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10775,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022861141,
+      0.082445867,
+      -0.163053596
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21602,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022167325,
+      0.083412154,
+      -0.162500368
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32743,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023019136,
+      0.08204054,
+      -0.162236925
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8426,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02216935,
+      0.083405494,
+      -0.162380846
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12968,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022411995,
+      0.082988033,
+      -0.163094174
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4033,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022179637,
+      0.083359494,
+      -0.162755294
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17360,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022499189,
+      0.082871259,
+      -0.163156891
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1987,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022236396,
+      0.083235078,
+      -0.162967306
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30540,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023193773,
+      0.082052452,
+      -0.16269155
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1985,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022174276,
+      0.083337885,
+      -0.162871016
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30385,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022112503,
+      0.083477631,
+      -0.162619345
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12817,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022101883,
+      0.083514139,
+      -0.162477093
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15015,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022294012,
+      0.082851149,
+      -0.161821241
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28339,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022257865,
+      0.083166045,
+      -0.163110385
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19555,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02235656,
+      0.083037951,
+      -0.163161883
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15164,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022701043,
+      0.082622182,
+      -0.163221279
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28337,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022106121,
+      0.083404558,
+      -0.162902297
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19565,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02238579,
+      0.082636887,
+      -0.161799273
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23959,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022869178,
+      0.082038729,
+      -0.161972499
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10781,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022672928,
+      0.082183247,
+      -0.161825541
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23948,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022525763,
+      0.082811937,
+      -0.163287289
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19559,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023152502,
+      0.082136199,
+      -0.162972445
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21601,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022047018,
+      0.083549154,
+      -0.162662392
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19406,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022130421,
+      0.083399042,
+      -0.162031941
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10769,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022037915,
+      0.083516571,
+      -0.162794571
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10622,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022101722,
+      0.083514387,
+      -0.162219187
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10771,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022198592,
+      0.083204926,
+      -0.16317101
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8579,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02290723,
+      0.082389461,
+      -0.16321975
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19553,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022127009,
+      0.08331804,
+      -0.163069576
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15175,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023255344,
+      0.081838166,
+      -0.16231342
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17211,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022178126,
+      0.083201484,
+      -0.161905371
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17209,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022042998,
+      0.083621596,
+      -0.162324708
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32732,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022645006,
+      0.082671368,
+      -0.163316229
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26143,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022368672,
+      0.082984321,
+      -0.163285408
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12972,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023306238,
+      0.081977773,
+      -0.162879709
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21756,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023322183,
+      0.081871047,
+      -0.162516959
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21755,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022812676,
+      0.08248565,
+      -0.16328977
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15163,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022452377,
+      0.082872375,
+      -0.163350517
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8573,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021966512,
+      0.083590144,
+      -0.162785692
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26141,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022050412,
+      0.083385604,
+      -0.163076654
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8425,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021991283,
+      0.083656269,
+      -0.162517326
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28190,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022076706,
+      0.083535835,
+      -0.162061229
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8575,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022194084,
+      0.083155334,
+      -0.163290037
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23797,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022041227,
+      0.083628206,
+      -0.162188543
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34925,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021956504,
+      0.083524724,
+      -0.162950637
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12819,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022111222,
+      0.083365937,
+      -0.161885494
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34927,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022295348,
+      0.083019709,
+      -0.163378248
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34777,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021989683,
+      0.083698911,
+      -0.162339764
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15161,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022033404,
+      0.083336951,
+      -0.163196448
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21749,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021911468,
+      0.083704653,
+      -0.162631422
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21751,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022105194,
+      0.083219656,
+      -0.163307562
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6380,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022677023,
+      0.082603405,
+      -0.163447412
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25995,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022175815,
+      0.082982245,
+      -0.16164509
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 10621,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021926035,
+      0.083739116,
+      -0.16249484
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17357,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02188105,
+      0.083570682,
+      -0.162966022
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34931,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023093234,
+      0.082188639,
+      -0.163296126
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32731,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022487233,
+      0.082796398,
+      -0.16346232
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26147,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023209545,
+      0.082084205,
+      -0.163152101
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34779,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022129648,
+      0.083189063,
+      -0.161722181
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32729,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02195159,
+      0.083378238,
+      -0.163221542
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23945,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021852435,
+      0.083518722,
+      -0.163084812
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17359,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022316951,
+      0.082943419,
+      -0.163491132
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30539,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022870937,
+      0.082393336,
+      -0.163447104
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17371,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023014927,
+      0.081804545,
+      -0.161887348
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12965,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021824653,
+      0.083688812,
+      -0.162810769
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30533,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021833512,
+      0.083758621,
+      -0.162657499
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6379,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022596363,
+      0.082669968,
+      -0.163503269
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26153,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022330459,
+      0.082539496,
+      -0.161586644
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30535,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022123403,
+      0.083119282,
+      -0.163452303
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4187,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022764031,
+      0.082491295,
+      -0.163511081
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8585,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022598948,
+      0.082074132,
+      -0.161601767
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23947,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022409524,
+      0.082827982,
+      -0.163554786
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 26155,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023422131,
+      0.081624247,
+      -0.162214998
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12802,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021760739,
+      0.083582267,
+      -0.163046611
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6377,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021931855,
+      0.083296721,
+      -0.163359268
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12967,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022223359,
+      0.083003424,
+      -0.16352104
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25993,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021912358,
+      0.083840558,
+      -0.162168426
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32581,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021959811,
+      0.083776318,
+      -0.162016267
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4183,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022008509,
+      0.083177458,
+      -0.163470263
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23782,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021742903,
+      0.083758786,
+      -0.162763774
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28189,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021864385,
+      0.083854662,
+      -0.16234264
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1838,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021993573,
+      0.083678358,
+      -0.16186535
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17194,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021707557,
+      0.083704607,
+      -0.162880495
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4182,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02261878,
+      0.08260852,
+      -0.163597509
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4181,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021767273,
+      0.083899383,
+      -0.162451221
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34939,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023245141,
+      0.081627226,
+      -0.161969077
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30387,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022029658,
+      0.083500835,
+      -0.161731953
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17364,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023544654,
+      0.081772724,
+      -0.162961999
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 8580,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023569986,
+      0.081677163,
+      -0.162609311
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12971,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022994271,
+      0.082249122,
+      -0.163497541
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4186,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022724905,
+      0.082496321,
+      -0.163604539
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6378,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021983846,
+      0.083114954,
+      -0.163562939
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 12966,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022418411,
+      0.082763809,
+      -0.16365069
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23946,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022212495,
+      0.082944221,
+      -0.163617449
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17363,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023135854,
+      0.082119207,
+      -0.163440019
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 34937,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022383204,
+      0.082260526,
+      -0.161442874
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19405,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02185322,
+      0.083928371,
+      -0.16212997
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 15013,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021914599,
+      0.083857589,
+      -0.162024684
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 1837,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021789803,
+      0.083938375,
+      -0.162313197
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6229,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021942432,
+      0.08379472,
+      -0.161831871
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32566,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.021663007,
+      0.083903149,
+      -0.16255697
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30534,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022534299,
+      0.08264668,
+      -0.163672343
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32730,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022101692,
+      0.082971509,
+      -0.163662639
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 19407,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022124586,
+      0.082907311,
+      -0.16145671
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 17358,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022313694,
+      0.082820877,
+      -0.16368397
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 5.8142,
+    "area_ratio_actual_over_intended": 1.0383,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     134
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 21.619916,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 34,
+    "sample_count": 134,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 1.0,
+    "footprint_frame": {
+     "anchor_m": [
+      -0.022597432,
+      0.082698276,
+      -0.162500442
+     ],
+     "normal": [
+      -0.781618,
+      0.580838,
+      0.227377
+     ],
+     "u_axis": [
+      0.587087,
+      0.808193,
+      -0.046404
+     ],
+     "v_axis": [
+      -0.210718,
+      0.09722,
+      -0.972701
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  },
+  "L_C6": {
+   "side": "L",
+   "level": "C6",
+   "bone_node": "vertebra_C06",
+   "glb_file": "P0_longus_capitis_both.glb",
+   "glb_sha256": "179477d520cfb65c85072b67e44e2dbeb772f94c02ca5e5ad1b9c55347a6675c",
+   "node_index": 6,
+   "mesh_index": 6,
+   "mesh_name": "vertebra_C06",
+   "primitive_index": 0,
+   "pos_accessor": 18,
+   "idx_accessor": 20,
+   "node_count": 19,
+   "triangle_total": 37984,
+   "triangles": [
+    4439,
+    4420,
+    32927,
+    23431,
+    6795,
+    32908,
+    35283,
+    13935,
+    13954,
+    4458,
+    9187,
+    23412,
+    16291,
+    4428,
+    25787,
+    13916,
+    11561,
+    25824,
+    18702,
+    32946,
+    23420,
+    28161,
+    35320,
+    18683,
+    4429,
+    37675,
+    9168,
+    18665,
+    32916,
+    21039,
+    18664,
+    37657,
+    6832,
+    11550,
+    37656,
+    30553,
+    9176,
+    16328,
+    30535,
+    25805,
+    11542,
+    4459,
+    32947,
+    13917,
+    25786,
+    2065,
+    23451,
+    37694,
+    9169,
+    2047,
+    28179,
+    30542,
+    2054,
+    11543,
+    28160,
+    13955,
+    23450,
+    21057,
+    32917,
+    35282,
+    32909,
+    28198,
+    30534,
+    13924,
+    23413,
+    4417,
+    16290,
+    21038,
+    18703,
+    2083,
+    21075,
+    2051,
+    35301,
+    37664,
+    23409,
+    6794,
+    25825,
+    4421,
+    16309,
+    30571,
+    9207,
+    9206,
+    32905,
+    16327,
+    37695,
+    28197,
+    21046,
+    6983,
+    13925,
+    23421,
+    25785,
+    11539,
+    2046,
+    13915,
+    18672
+   ],
+   "triangle_count": 95,
+   "samples": [
+    {
+     "triangle": 4439,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024071054,
+      0.085204942,
+      -0.176069535
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4420,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024011153,
+      0.085291316,
+      -0.176192271
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32927,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024197827,
+      0.0850112,
+      -0.176211039
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23431,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024198195,
+      0.084935085,
+      -0.176021574
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6795,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023892838,
+      0.085424108,
+      -0.176074224
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32908,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02405964,
+      0.085214912,
+      -0.176463151
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35283,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023801742,
+      0.085492292,
+      -0.176273556
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13935,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024265214,
+      0.084915211,
+      -0.176432105
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13954,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024091527,
+      0.085015648,
+      -0.175741535
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4458,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023989744,
+      0.085272296,
+      -0.175795315
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9187,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024309822,
+      0.084735562,
+      -0.176191648
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23412,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024194004,
+      0.085029046,
+      -0.17651822
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16291,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023661669,
+      0.085599439,
+      -0.176224139
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4428,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02382717,
+      0.08548689,
+      -0.175785625
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25787,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023867662,
+      0.08539759,
+      -0.176529838
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13916,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02397774,
+      0.08527588,
+      -0.176613845
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11561,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02433808,
+      0.084587798,
+      -0.176134145
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25824,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024227438,
+      0.084672396,
+      -0.17587865
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18702,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024093209,
+      0.084900352,
+      -0.175658178
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32946,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023984633,
+      0.085194772,
+      -0.175605705
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23420,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023618559,
+      0.085655337,
+      -0.175941562
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28161,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023544305,
+      0.085640366,
+      -0.176383965
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35320,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02417274,
+      0.084566657,
+      -0.175712094
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18683,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024368519,
+      0.084719874,
+      -0.176564828
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4429,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023863218,
+      0.085422011,
+      -0.175628671
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37675,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024406563,
+      0.084616385,
+      -0.176462898
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9168,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024199491,
+      0.08498104,
+      -0.17671068
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18665,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023751927,
+      0.085459813,
+      -0.176661909
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32916,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023662211,
+      0.085635663,
+      -0.175645759
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21039,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023388777,
+      0.085722749,
+      -0.176280431
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18664,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023965632,
+      0.085237141,
+      -0.176797209
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37657,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02361344,
+      0.085552096,
+      -0.176641138
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6832,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024334679,
+      0.084227064,
+      -0.175964205
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11550,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02335013,
+      0.085784591,
+      -0.175970584
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37656,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024077117,
+      0.085099345,
+      -0.176832022
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30553,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02444983,
+      0.084334679,
+      -0.176288228
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9176,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023460719,
+      0.085758694,
+      -0.175792594
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16328,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023999946,
+      0.084710679,
+      -0.175402025
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30535,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023262429,
+      0.085703518,
+      -0.176558111
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25805,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024393888,
+      0.08465471,
+      -0.176745357
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11542,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024296453,
+      0.084802532,
+      -0.176805552
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4459,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024320938,
+      0.084050579,
+      -0.175911354
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32947,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024126378,
+      0.08421525,
+      -0.175587874
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13917,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023741876,
+      0.085411993,
+      -0.17685079
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25786,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023846771,
+      0.085310842,
+      -0.176901048
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2065,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024465088,
+      0.084128677,
+      -0.176219184
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23451,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02399239,
+      0.084542588,
+      -0.175373172
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37694,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023928026,
+      0.085029529,
+      -0.175334506
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9169,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023464407,
+      0.085568994,
+      -0.176839013
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2047,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023034743,
+      0.085761088,
+      -0.1764718
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28179,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024536936,
+      0.084318928,
+      -0.176599171
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30542,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023162458,
+      0.085850533,
+      -0.175887149
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2054,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023001906,
+      0.08582886,
+      -0.176155627
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11543,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023317026,
+      0.085634856,
+      -0.176780591
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28160,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024087873,
+      0.084996521,
+      -0.177015422
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13955,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024070894,
+      0.084078915,
+      -0.175504353
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23450,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023793383,
+      0.085345906,
+      -0.175213104
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21057,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024588145,
+      0.084136974,
+      -0.176574819
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32917,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023710415,
+      0.085530775,
+      -0.175246054
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35282,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023853162,
+      0.085227767,
+      -0.177070737
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32909,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023629969,
+      0.085434536,
+      -0.176995911
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28198,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023835226,
+      0.084947121,
+      -0.175132297
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30534,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024314641,
+      0.084699953,
+      -0.176969377
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13924,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023545613,
+      0.085722307,
+      -0.175334193
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23413,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023459771,
+      0.085511331,
+      -0.177021017
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4417,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022858768,
+      0.085719553,
+      -0.176665507
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16290,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.02396059,
+      0.085100346,
+      -0.177096695
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21038,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024184194,
+      0.084816305,
+      -0.177092448
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18703,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023933155,
+      0.084132333,
+      -0.175304642
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2083,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024425267,
+      0.083761169,
+      -0.176055301
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21075,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024177743,
+      0.083811793,
+      -0.175672419
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2051,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022787168,
+      0.085872065,
+      -0.175988557
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 35301,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024532786,
+      0.08436182,
+      -0.176851742
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37664,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023360569,
+      0.085837525,
+      -0.175406618
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23409,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023162822,
+      0.085616122,
+      -0.176944671
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6794,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023715799,
+      0.085282059,
+      -0.177186927
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25825,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023920184,
+      0.08393288,
+      -0.175319532
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 4421,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023626866,
+      0.085365754,
+      -0.177152356
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16309,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024591913,
+      0.084232327,
+      -0.176788649
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 30571,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024338407,
+      0.083600669,
+      -0.175899638
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9207,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023826823,
+      0.084609227,
+      -0.175107496
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 9206,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023766455,
+      0.085262351,
+      -0.175085966
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 32905,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.022917483,
+      0.08562565,
+      -0.17697043
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 16327,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024011048,
+      0.083688468,
+      -0.1754611
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 37695,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023813089,
+      0.08439248,
+      -0.175108815
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 28197,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024131116,
+      0.083622656,
+      -0.175612196
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 21046,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023027605,
+      0.085935328,
+      -0.175469298
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 6983,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024608926,
+      0.083837285,
+      -0.176432095
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13925,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023658307,
+      0.08550167,
+      -0.175021503
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 23421,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023578163,
+      0.08567517,
+      -0.175162105
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 25785,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023910064,
+      0.085055948,
+      -0.177241772
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 11539,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023325924,
+      0.085498529,
+      -0.177165292
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 2046,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024454429,
+      0.084410802,
+      -0.177074173
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 13915,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.024144713,
+      0.084760501,
+      -0.177237894
+     ],
+     "reconstruction_error_mm": 0.0
+    },
+    {
+     "triangle": 18672,
+     "barycentric": [
+      0.375,
+      0.375,
+      0.25
+     ],
+     "point_m": [
+      -0.023395504,
+      0.08582504,
+      -0.175177144
+     ],
+     "reconstruction_error_mm": 0.0
+    }
+   ],
+   "metrics": {
+    "intended_footprint_area_mm2": 5.5999,
+    "actual_triangle_area_mm2": 6.7193,
+    "area_ratio_actual_over_intended": 1.1999,
+    "connected_components": 1,
+    "connected_components_before_largest": 1,
+    "connected_components_edge_adjacency": 1,
+    "edge_component_sizes_desc": [
+     95
+    ],
+    "midline_gate_mm": 0.5,
+    "min_vertex_midline_mm": 22.501305,
+    "triangles_violating_midline": 0,
+    "normal_gate_cos60": true,
+    "ellipse_gate": 1.0,
+    "area_target_forced": false,
+    "dropped_triangles": 0,
+    "boundary_edges": 35,
+    "sample_count": 95,
+    "barycentric_min": 0.25,
+    "barycentric_sum_max_dev": 0.0,
+    "reconstruction_error_max_mm": 0.0,
+    "samples_inside_intended_ellipse_fraction": 0.9684,
+    "footprint_frame": {
+     "anchor_m": [
+      -0.024095254,
+      0.085176027,
+      -0.176124793
+     ],
+     "normal": [
+      -0.833002,
+      0.553133,
+      0.012328
+     ],
+     "u_axis": [
+      0.55217,
+      0.832544,
+      -0.044488
+     ],
+     "v_axis": [
+      -0.034872,
+      -0.030251,
+      -0.998934
+     ],
+     "half_u_mm": 1.55,
+     "half_v_mm": 1.15
+    }
+   },
+   "screen": {
+    "errors": [],
+    "status": "STRUCTURAL_MASK_PASS"
+   }
+  }
+ },
+ "count": 10,
+ "verification": {
+  "sites": 10,
+  "sites_with_errors": 0,
+  "errors": [],
+  "barycentric_violations": 0,
+  "max_reconstruction_error_mm": 0.0,
+  "max_connected_components": 1,
+  "max_connected_components_edge_adjacency": 1,
+  "midline_violating_triangles": 0,
+  "total_samples": 684,
+  "independent_reread": {
+   "max_reconstruction_error_mm": 8.32e-07,
+   "barycentric_violations": 0,
+   "connected_components_per_site": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "connected_components_edge_per_site": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "midline_violating_triangles": 0,
+   "pass": true
+  }
+ }
+}

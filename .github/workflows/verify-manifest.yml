@@ -1,0 +1,20 @@
+name: Verify skeleton manifest
+on:
+  pull_request:
+  push:
+    branches: [main, "feature/**"]
+permissions:
+  contents: read
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check app.js && node --check h3y-bone-shader.js && node --check h3y-muscle-shader.js
+      - run: node scripts/verify-manifest.mjs
+      - run: node --test scripts/muscle-layer.test.mjs
+      - run: node --check p0-v13-provider.js && node scripts/verify-p0-source.mjs

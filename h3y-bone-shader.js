@@ -648,7 +648,7 @@ if (uRim > 0.001) {
  * 씬(또는 GLB 루트)의 모든 메시를 표면 재질로 교체합니다.
  * 뼈 메시에는 로드 시 골단 표시(COLOR_0.a)를 굽습니다.
  */
-function applyH3YBoneShader(THREE, root, options) {
+function applyH3YSurfaceShader(THREE, root, options) {
   options = options || {};
   if (options.textureRoot) H3Y_TEX_STATE.root = options.textureRoot;
   h3yLoadTextures(THREE, H3Y_TEX_STATE.root);
@@ -656,7 +656,7 @@ function applyH3YBoneShader(THREE, root, options) {
   const cache = new Map();
   const materials = [];
   root.traverse((o) => {
-    if (!o.isMesh) return;
+    if (!o.isMesh || (options.meshFilter && !options.meshFilter(o))) return;
     const src = Array.isArray(o.material) ? o.material[0] : o.material;
     const key = (src && src.name) || 'h3y_bone';
     if (!cache.has(key)) cache.set(key, createH3YBoneMaterial(THREE, src, options));
@@ -694,6 +694,18 @@ function applyH3YBoneShader(THREE, root, options) {
   return api;
 }
 
+// The same existing surface implementation has dedicated modes for disc/ligament.
+function applyH3YBoneShader(THREE, root, options) {
+  const requested = options && options.meshFilter;
+  return applyH3YSurfaceShader(THREE, root, Object.assign({}, options, {
+    meshFilter: o => o.userData.h3yLayer !== 'muscle' && o.userData.h3yLayer !== 'tissue' && (!requested || requested(o))
+  }));
+}
+function applyH3YTissueShader(THREE, root, options) {
+  return applyH3YSurfaceShader(THREE, root, Object.assign({}, options, {
+    meshFilter: o => o.userData.h3yLayer === 'tissue'
+  }));
+}
 if (typeof window !== 'undefined') {
-  window.H3YBoneShader = { createH3YBoneMaterial, applyH3YBoneShader, H3Y_SURFACE, H3Y_TEX_STATE };
+  window.H3YBoneShader = { createH3YBoneMaterial, applyH3YBoneShader, applyH3YTissueShader, H3Y_SURFACE, H3Y_TEX_STATE };
 }

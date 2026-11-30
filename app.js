@@ -634,6 +634,7 @@
     var btn = $('muscleBtn'), row = $('muscleRow'), list = muscleOf(S.current);
     if (!btn || !row) return;
     row.hidden = !list.length;
+    row.style.display = list.length ? 'flex' : 'none';
     btn.classList.toggle('on', S.muscleOn);
     btn.setAttribute('aria-pressed', String(S.muscleOn));
     btn.textContent = '근육 ' + (S.muscleOn ? 'ON' : 'OFF');
@@ -648,6 +649,7 @@
   }
   function disposeMuscle() {
     S.muscleSeq++;
+    S.muscleErrors = [];
     if (S.mixer) { S.mixer.stop(); S.mixer = null; }
     S.muscleApis.forEach(function (api) { if (api.dispose) api.dispose(); });
     S.muscleApis = [];
@@ -681,6 +683,7 @@
           mixer.clipAction(gltf.animations[0]).play(); mixers.push({ mixer: mixer, root: gltf.scene });
         }
       } catch (e) {
+        if (api && api.dispose) api.dispose();
         if (gltf) disposeScene(gltf.scene);
         if (seq === S.muscleSeq) failures.push(item.slug + ': ' + e.message);
       }
@@ -693,6 +696,7 @@
     }, stop: function () { mixers.forEach(function (m) { m.mixer.stopAllAction(); m.mixer.uncacheRoot(m.root); }); } };
     updateSceneBudget(); applyShadow(); notifyMotion();
     if (failures.length) { console.warn('Muscle layer', failures); statusEl.textContent = '근육 로드 실패: ' + failures.length; }
+    S.muscleErrors = failures;
   }
   function setTissue(kind, on) {
     S.tissue[kind] = !!on;
